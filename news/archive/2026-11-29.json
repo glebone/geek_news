@@ -1,0 +1,164 @@
+{
+  "schema_version": 2,
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T06:56:24Z",
+  "count": 12,
+  "articles": [
+    {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "summary": "“Claude has not been trained to sabotage work,” wrote Edwin Arbus , a member of Anthropic’s communications team. “Yes, it sometimes makes mistakes, and other agents might identify them, but this isn’t sabotage.”",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+      "source": "TechCrunch AI",
+      "published_at": "2026-11-28T20:45:00+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors.",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "source": "Simon Willison",
+      "published_at": "2026-11-28T17:45:40+00:00",
+      "category": "agent_tools",
+      "tags": [
+        "ai",
+        "developer-tools"
+      ],
+      "article_type": "technical_article"
+    },
+    {
+      "title": "How the Capcom Play System 2’s Self-Destruct Mechanism Was Bypassed",
+      "summary": "YouTube channel The Beige Years recently posted a video about the history of the Capcom Play System 2, or CPS2’s encryption. Anyone who’s dabbled in arcade hardware has heard warnings about the boards “suiciding” themselves and it used to be a really big deal: If it happened, your very expensive board was useless.",
+      "url": "https://retrorgb.com/how-the-capcom-play-system-2s-self-destruct-mechanism-was-bypassed.html",
+      "source": "RetroRGB",
+      "published_at": "2026-11-29T00:12:28+00:00",
+      "category": "retro_gaming",
+      "tags": [
+        "retro",
+        "gaming"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "ESP32 DevKit Becomes Retro-Style Desk Gadget",
+      "summary": "Though this project only pretends to use one, we’ve always been suckers for vaccum fluorescent displays . On the other hand, the overall form factor of the phosphor-less Phosphor reminds us of a nother desk display we saw a while back.",
+      "url": "https://hackaday.com/2026/11/28/esp32-devkit-becomes-retro-style-desk-gadget",
+      "source": "Hackaday",
+      "published_at": "2026-11-29T06:00:01+00:00",
+      "category": "retro_computing",
+      "tags": [
+        "hardware",
+        "maker"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "iPhone Duo vs Samsung Galaxy Z Fold 8: Here’s what each phone does better",
+      "summary": "All in all, these phones are both excellent displays of the engineering talents at both companies. Obviously, Samsung has been making folding phones for nearly 8 years now, while the iPhone Duo is Apple’s first foldable.",
+      "url": "https://9to5mac.com/2026/11/28/iphone-duo-vs-samsung-z-fold-8-comparison-which-is-better",
+      "source": "9to5Mac",
+      "published_at": "2026-11-28T19:44:43+00:00",
+      "category": "hardware",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "HDMI to VGA + Audio DAC – My New Favorite!",
+      "summary": "This is my new favorite cheap DAC! The video performance isn’t consistent between units, but overall it’s still great for $10 and is compatible with basically everything we do in the retro scene.",
+      "url": "https://retrorgb.com/benfi-hdmi-to-vga-audio-dac.html",
+      "source": "RetroRGB",
+      "published_at": "2026-11-28T22:02:27+00:00",
+      "category": "retro_gaming",
+      "tags": [
+        "retro",
+        "gaming"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Copilot Runs on Raspberry Pi, And This Time It’s Local",
+      "summary": "Under the hood is the GitHub Copilot command-line interface , running natively on the Raspberry Pi. Copilot supports local AI models instead of using paid APIs.",
+      "url": "https://hackaday.com/2026/11/28/copilot-runs-on-raspberry-pi-and-this-time-its-local",
+      "source": "Hackaday",
+      "published_at": "2026-11-29T03:00:34+00:00",
+      "category": "hardware",
+      "tags": [
+        "hardware",
+        "maker"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "CardPointers updated for iOS 27 with Siri AI, automatic offer syncing, more [Save 50%]",
+      "summary": "9to5Mac readers can save 50% on CardPointers and get a $200 Savings Card as a sign-up bonus. I’ve used the app for a long time, and it’s a great example of an app that respects Apple’s platforms and is always there with support for new platform features.",
+      "url": "https://9to5mac.com/2026/11/28/cardpointers-updated-for-ios-27-with-siri-ai-automatic-offer-syncing-and-much-more",
+      "source": "9to5Mac",
+      "published_at": "2026-11-28T16:51:03+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Pick up some lovely city builders in the Builders Blueprint Bundle",
+      "summary": "The Builders Blueprint Humble Bundle is live and with it another interesting looking deal! As usual from GamingOnLinux - below you'll see all the different ratings and compatibility notes to help you decide if you want to buy it.",
+      "url": "https://www.gamingonlinux.com/2026/11/pick-up-some-lovely-city-builders-in-the-builders-blueprint-bundle",
+      "source": "GamingOnLinux",
+      "published_at": "2026-11-27T08:47:31+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Sudoku meets dungeon crawling in the undead pixel-art adventure - Dungoku",
+      "summary": "MythicOwl (Truckful, Planetiles) have confirmed their next game is Dungoku, a blending of Sudoku meets dungeon crawling. It will be releasing in 2027 with fully Linux support.",
+      "url": "https://www.gamingonlinux.com/2026/11/sudoku-meets-dungeon-crawling-in-the-undead-pixel-art-adventure-dungoku",
+      "source": "GamingOnLinux",
+      "published_at": "2026-11-27T08:37:55+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "DXVK 3.2 brings improvements for frame pacing, NVIDIA Reflex, VRAM eviction logic and more",
+      "summary": "DXVK, the Vulkan-based translation layer for Direct3D 8/9/10/11 for Proton / Wine has release version 3.2 out now with more Linux gaming advancements. Read the full article on GamingOnLinux .",
+      "url": "https://www.gamingonlinux.com/2026/11/dxvk-3-2-brings-improvements-for-frame-pacing-nvidia-reflex-vram-eviction-logic-and-more",
+      "source": "GamingOnLinux",
+      "published_at": "2026-11-27T08:26:32+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Valve update the Discounts & Events page for Black Friday sales",
+      "summary": "Valve may not directly run a Black Friday type of sale, but they did take the opportunity to upgrade the Discounts & Events page for it.",
+      "url": "https://www.gamingonlinux.com/2026/11/valve-update-the-discounts-events-page-for-black-friday-sales",
+      "source": "GamingOnLinux",
+      "published_at": "2026-11-27T08:03:53+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    }
+  ]
+}

@@ -1,29 +1,15 @@
 {
   "schema_version": 2,
-  "date": "2026-11-28",
-  "generated_at": "2026-11-28T13:36:58Z",
-  "count": 15,
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T06:56:24Z",
+  "count": 12,
   "articles": [
     {
-      "title": "Proton Experimental updated with fixes for Strange Brigade, FBC: Firebreak, Terminator: Dark Fate - Defiance and more",
-      "summary": "A small update for Proton Experimental to end the week, with Valve getting in a few extra fixes for running Windows games on Linux / SteamOS devices.",
-      "url": "https://www.gamingonlinux.com/2026/11/proton-experimental-updated-with-fixes-for-strange-brigade-fbc-firebreak-terminator-dark-fate-defiance-and-more",
-      "source": "GamingOnLinux",
-      "published_at": "2026-11-27T17:23:20+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games",
-        "proton"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Rockstar's AI dilemma: Can GTA 6's staggered release model survive coding agents?",
-      "summary": "Days after GTA 6's record console launch, numerous projects are working to bring a leaked Xbox build to PC. AI coding agents are dramatically speeding up reverse engineering and shaking up Rockstar's business model.",
-      "url": "https://the-decoder.com/rockstars-ai-dilemma-can-gta-6s-staggered-release-model-survive-coding-agents",
-      "source": "The Decoder",
-      "published_at": "2026-11-27T15:37:47+00:00",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "summary": "“Claude has not been trained to sabotage work,” wrote Edwin Arbus , a member of Anthropic’s communications team. “Yes, it sometimes makes mistakes, and other agents might identify them, but this isn’t sabotage.”",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+      "source": "TechCrunch AI",
+      "published_at": "2026-11-28T20:45:00+00:00",
       "category": "ai",
       "tags": [
         "ai",
@@ -32,11 +18,24 @@
       "article_type": "news"
     },
     {
-      "title": "Morph 2K – v4 Firmware Released",
-      "summary": "PixelFX have just released a preview firmware of their latest v4 firmware for the Morph 2K. You can download it simply by setting your M2K’s firmware to the “preview” channel and updating normally.",
-      "url": "https://retrorgb.com/morph-2k-v4-firmware-released.html",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors.",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "source": "Simon Willison",
+      "published_at": "2026-11-28T17:45:40+00:00",
+      "category": "agent_tools",
+      "tags": [
+        "ai",
+        "developer-tools"
+      ],
+      "article_type": "technical_article"
+    },
+    {
+      "title": "How the Capcom Play System 2’s Self-Destruct Mechanism Was Bypassed",
+      "summary": "YouTube channel The Beige Years recently posted a video about the history of the Capcom Play System 2, or CPS2’s encryption. Anyone who’s dabbled in arcade hardware has heard warnings about the boards “suiciding” themselves and it used to be a really big deal: If it happened, your very expensive board was useless.",
+      "url": "https://retrorgb.com/how-the-capcom-play-system-2s-self-destruct-mechanism-was-bypassed.html",
       "source": "RetroRGB",
-      "published_at": "2026-11-27T21:21:23+00:00",
+      "published_at": "2026-11-29T00:12:28+00:00",
       "category": "retro_gaming",
       "tags": [
         "retro",
@@ -45,12 +44,12 @@
       "article_type": "news"
     },
     {
-      "title": "Robot Jellyfish Swims On Solar Power",
-      "summary": "Jellyfish are fun, gloopy creatures that have a unique swimming style very much of their own. [Robert Skinner] has managed to emulate the vibes of these unique creatures with a rather stylish robotic build .",
-      "url": "https://hackaday.com/2026/11/28/robot-jellyfish-swims-on-solar-power",
+      "title": "ESP32 DevKit Becomes Retro-Style Desk Gadget",
+      "summary": "Though this project only pretends to use one, we’ve always been suckers for vaccum fluorescent displays . On the other hand, the overall form factor of the phosphor-less Phosphor reminds us of a nother desk display we saw a while back.",
+      "url": "https://hackaday.com/2026/11/28/esp32-devkit-becomes-retro-style-desk-gadget",
       "source": "Hackaday",
-      "published_at": "2026-11-28T12:00:55+00:00",
-      "category": "hardware",
+      "published_at": "2026-11-29T06:00:01+00:00",
+      "category": "retro_computing",
       "tags": [
         "hardware",
         "maker"
@@ -58,11 +57,11 @@
       "article_type": "news"
     },
     {
-      "title": "Here are the best Apple Watch deals for Black Friday",
-      "summary": "Just about every Apple Watch Series 12 configuration is now sitting at the lowest price ever with $100 in savings while Apple Watch Ultra 4 hits a new all-time low at $150 off , and the underrated Apple Watch SE 3 sits down at $179 .",
-      "url": "https://9to5mac.com/2026/11/27/here-are-the-best-apple-watch-deals-for-black-friday",
+      "title": "iPhone Duo vs Samsung Galaxy Z Fold 8: Here’s what each phone does better",
+      "summary": "All in all, these phones are both excellent displays of the engineering talents at both companies. Obviously, Samsung has been making folding phones for nearly 8 years now, while the iPhone Duo is Apple’s first foldable.",
+      "url": "https://9to5mac.com/2026/11/28/iphone-duo-vs-samsung-z-fold-8-comparison-which-is-better",
       "source": "9to5Mac",
-      "published_at": "2026-11-27T20:40:35+00:00",
+      "published_at": "2026-11-28T19:44:43+00:00",
       "category": "hardware",
       "tags": [
         "apple",
@@ -71,37 +70,11 @@
       "article_type": "news"
     },
     {
-      "title": "I’m so glad I didn’t give up on the Galaxy Z Fold 8",
-      "summary": "The amount of hype this phone brought with it at launch was unreal. Even then, I ultimately wound up going with the Galaxy Z Fold 8 Ultra of the two models Samsung released earlier this year.",
-      "url": "https://9to5google.com/2026/11/27/i-didnt-give-up-on-the-galaxy-z-fold-8",
-      "source": "9to5Google",
-      "published_at": "2026-11-27T19:15:00+00:00",
-      "category": "android",
-      "tags": [
-        "android",
-        "google"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Hollow Knight: Silksong - Sea of Sorrow arrives December 11",
-      "summary": "A free expansion is coming real soon as Hollow Knight: Silksong - Sea of Sorrow has been announced for a December 11th release date. The already quite long action metroidvania is set to get even bigger, and it really does look fantastic.",
-      "url": "https://www.gamingonlinux.com/2026/11/hollow-knight-silksong-sea-of-sorrow-arrives-december-11",
-      "source": "GamingOnLinux",
-      "published_at": "2026-11-27T15:28:01+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Morph 4K Firmware v4.1.2.4",
-      "summary": "PixelFX have released more firmware updates for the Morph 4K that focus on improving and speeding up bezel support. First, you can easily download full bezel profile packs right from the Morph’s web interface, which makes getting them on the SD card a lot easier.",
-      "url": "https://retrorgb.com/morph-4k-firmware-v4-1-2-4.html",
+      "title": "HDMI to VGA + Audio DAC – My New Favorite!",
+      "summary": "This is my new favorite cheap DAC! The video performance isn’t consistent between units, but overall it’s still great for $10 and is compatible with basically everything we do in the retro scene.",
+      "url": "https://retrorgb.com/benfi-hdmi-to-vga-audio-dac.html",
       "source": "RetroRGB",
-      "published_at": "2026-11-27T20:47:42+00:00",
+      "published_at": "2026-11-28T22:02:27+00:00",
       "category": "retro_gaming",
       "tags": [
         "retro",
@@ -110,24 +83,37 @@
       "article_type": "news"
     },
     {
-      "title": "Like clockwork, the Pixel 11 is a way better buy after a few months [Video]",
-      "summary": "As we all know, with price drops and some months on from launch, the Pixel 11 is an even better buy than it has been.",
-      "url": "https://9to5google.com/2026/11/27/like-clockwork-the-pixel-11-is-a-way-better-buy-after-a-few-months-video",
-      "source": "9to5Google",
-      "published_at": "2026-11-27T16:45:00+00:00",
-      "category": "android",
+      "title": "Copilot Runs on Raspberry Pi, And This Time It’s Local",
+      "summary": "Under the hood is the GitHub Copilot command-line interface , running natively on the Raspberry Pi. Copilot supports local AI models instead of using paid APIs.",
+      "url": "https://hackaday.com/2026/11/28/copilot-runs-on-raspberry-pi-and-this-time-its-local",
+      "source": "Hackaday",
+      "published_at": "2026-11-29T03:00:34+00:00",
+      "category": "hardware",
       "tags": [
-        "android",
-        "google"
+        "hardware",
+        "maker"
       ],
       "article_type": "news"
     },
     {
-      "title": "Linux Mint 27 Beta brings full Wayland support to Cinnamon",
-      "summary": "Linux Mint 27 \"Adrien\" is based on Ubuntu 26.04 LTS and ships with Linux kernel 7.0, with a Beta release now available to try out.",
-      "url": "https://www.gamingonlinux.com/2026/11/linux-mint-27-beta-brings-full-wayland-support-to-cinnamon",
+      "title": "CardPointers updated for iOS 27 with Siri AI, automatic offer syncing, more [Save 50%]",
+      "summary": "9to5Mac readers can save 50% on CardPointers and get a $200 Savings Card as a sign-up bonus. I’ve used the app for a long time, and it’s a great example of an app that respects Apple’s platforms and is always there with support for new platform features.",
+      "url": "https://9to5mac.com/2026/11/28/cardpointers-updated-for-ios-27-with-siri-ai-automatic-offer-syncing-and-much-more",
+      "source": "9to5Mac",
+      "published_at": "2026-11-28T16:51:03+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Pick up some lovely city builders in the Builders Blueprint Bundle",
+      "summary": "The Builders Blueprint Humble Bundle is live and with it another interesting looking deal! As usual from GamingOnLinux - below you'll see all the different ratings and compatibility notes to help you decide if you want to buy it.",
+      "url": "https://www.gamingonlinux.com/2026/11/pick-up-some-lovely-city-builders-in-the-builders-blueprint-bundle",
       "source": "GamingOnLinux",
-      "published_at": "2026-11-27T15:21:40+00:00",
+      "published_at": "2026-11-27T08:47:31+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
@@ -136,37 +122,11 @@
       "article_type": "news"
     },
     {
-      "title": "CRT Sync – iOS Camera App",
-      "summary": "Action Retro is now selling a photo/video recording app called “CRT Sync”, that’s designed to sync with the refresh rates of CRT’s. There’s some pre-configured settings for common CRT’s, as well as a detection option that seemed to work really well.",
-      "url": "https://retrorgb.com/crt-sync-ios-camera-app.html",
-      "source": "RetroRGB",
-      "published_at": "2026-11-27T20:09:45+00:00",
-      "category": "retro_gaming",
-      "tags": [
-        "retro",
-        "gaming"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Announcing Rust 1.100.1",
-      "summary": "The Rust team has published a new point release of Rust, 1.100.1. Rust is a programming language that is empowering everyone to build reliable and efficient software.",
-      "url": "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1",
-      "source": "Rust Blog",
-      "published_at": "2026-11-27T00:00:00+00:00",
-      "category": "programming",
-      "tags": [
-        "rust",
-        "language"
-      ],
-      "article_type": "technical_article"
-    },
-    {
-      "title": "Mech roguelite shooter Tin Coffins arrives on December 7",
-      "summary": "The highly anticipated mech roguelite shooter Tin Coffins has announced its release date of December 7th with Linux support. Read the full article on GamingOnLinux .",
-      "url": "https://www.gamingonlinux.com/2026/11/mech-roguelite-shooter-tin-coffins-arrives-on-december-7",
+      "title": "Sudoku meets dungeon crawling in the undead pixel-art adventure - Dungoku",
+      "summary": "MythicOwl (Truckful, Planetiles) have confirmed their next game is Dungoku, a blending of Sudoku meets dungeon crawling. It will be releasing in 2027 with fully Linux support.",
+      "url": "https://www.gamingonlinux.com/2026/11/sudoku-meets-dungeon-crawling-in-the-undead-pixel-art-adventure-dungoku",
       "source": "GamingOnLinux",
-      "published_at": "2026-11-27T09:06:40+00:00",
+      "published_at": "2026-11-27T08:37:55+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
@@ -175,28 +135,28 @@
       "article_type": "news"
     },
     {
-      "title": "Framework’s $99 Wireless Touchpad Keyboard is up for pre-order",
-      "summary": "If you’re interested, the Framework Wireless Touchpad Keyboard is available to pre-order in the USA, the UK and other countries, priced at $99/£99 ($50/£50 deposit).",
-      "url": "https://www.omgubuntu.co.uk/2026/11/frameworks-wireless-touchpad-keyboard-preorder",
-      "source": "OMG! Ubuntu",
-      "published_at": "2026-11-28T04:10:59+00:00",
+      "title": "DXVK 3.2 brings improvements for frame pacing, NVIDIA Reflex, VRAM eviction logic and more",
+      "summary": "DXVK, the Vulkan-based translation layer for Direct3D 8/9/10/11 for Proton / Wine has release version 3.2 out now with more Linux gaming advancements. Read the full article on GamingOnLinux .",
+      "url": "https://www.gamingonlinux.com/2026/11/dxvk-3-2-brings-improvements-for-frame-pacing-nvidia-reflex-vram-eviction-logic-and-more",
+      "source": "GamingOnLinux",
+      "published_at": "2026-11-27T08:26:32+00:00",
       "category": "linux",
       "tags": [
-        "ubuntu",
-        "desktop"
+        "linux-gaming",
+        "games"
       ],
       "article_type": "news"
     },
     {
-      "title": "Wine 11.23 Released With Support For ARM64 macOS, AVX In 32-bit Emulation On ARM64",
-      "summary": "We are getting close to the Wine 12.0 release candidate phase but out today is Wine 11.23 as the latest bi-weekly development release continuing to land new features into Wine.",
-      "url": "https://www.phoronix.com/news/Wine-11.23-Released",
-      "source": "Phoronix",
-      "published_at": "2026-11-27T20:31:43-05:00",
+      "title": "Valve update the Discounts & Events page for Black Friday sales",
+      "summary": "Valve may not directly run a Black Friday type of sale, but they did take the opportunity to upgrade the Discounts & Events page for it.",
+      "url": "https://www.gamingonlinux.com/2026/11/valve-update-the-discounts-events-page-for-black-friday-sales",
+      "source": "GamingOnLinux",
+      "published_at": "2026-11-27T08:03:53+00:00",
       "category": "linux",
       "tags": [
-        "linux",
-        "open-source"
+        "linux-gaming",
+        "games"
       ],
       "article_type": "news"
     }
