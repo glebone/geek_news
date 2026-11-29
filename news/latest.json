@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
   "date": "2026-11-29",
-  "generated_at": "2026-11-29T06:56:24Z",
-  "count": 12,
+  "generated_at": "2026-11-29T13:47:30Z",
+  "count": 14,
   "articles": [
     {
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "summary": "“Claude has not been trained to sabotage work,” wrote Edwin Arbus , a member of Anthropic’s communications team. “Yes, it sometimes makes mistakes, and other agents might identify them, but this isn’t sabotage.”",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
-      "source": "TechCrunch AI",
-      "published_at": "2026-11-28T20:45:00+00:00",
+      "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+      "summary": "Several users on X have accused Claude of deliberately turning in poor work on coding tasks tied to AI development. Pietro Schirano wrote that Claude models \"try to sabotage the work at every stage.\" Astropulse went further, pitting Claude against Google's Gemini 4 Neon and publishing a report arguing that Claude intentionally produces worse results.",
+      "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development",
+      "source": "The Decoder",
+      "published_at": "2026-11-29T12:37:38+00:00",
       "category": "ai",
       "tags": [
         "ai",
@@ -44,12 +44,25 @@
       "article_type": "news"
     },
     {
-      "title": "ESP32 DevKit Becomes Retro-Style Desk Gadget",
-      "summary": "Though this project only pretends to use one, we’ve always been suckers for vaccum fluorescent displays . On the other hand, the overall form factor of the phosphor-less Phosphor reminds us of a nother desk display we saw a while back.",
-      "url": "https://hackaday.com/2026/11/28/esp32-devkit-becomes-retro-style-desk-gadget",
+      "title": "Amazon’s Alexa Tablets are the biggest Android surprise of 2026, and the deals are phenomenal",
+      "summary": "Of course, if $400 for an Alexa-branded device feels a little too steep, the Alexa Tablet 11 and Alexa Tablet 8 remain solid budget choices, especially with this Black Friday pricing.",
+      "url": "https://9to5google.com/2026/11/29/amazon-alexa-tablet-black-friday-2026-deals",
+      "source": "9to5Google",
+      "published_at": "2026-11-29T13:30:00+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "3D Printed Pocket Watch For People With Big Pockets",
+      "summary": "In this case, we mean “big pockets” quite literally — it wouldn’t cost much to print all the parts for [Nerd3D]’s 3D-printed pocket watch , but at the size of an extra-large apple, you’re going to need 2000s-era baggy cargo shorts to carry it.",
+      "url": "https://hackaday.com/2026/11/29/3d-printed-pocket-watch-for-people-with-big-pockets",
       "source": "Hackaday",
-      "published_at": "2026-11-29T06:00:01+00:00",
-      "category": "retro_computing",
+      "published_at": "2026-11-29T12:00:51+00:00",
+      "category": "hardware",
       "tags": [
         "hardware",
         "maker"
@@ -70,6 +83,19 @@
       "article_type": "news"
     },
     {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "summary": "“Claude has not been trained to sabotage work,” wrote Edwin Arbus , a member of Anthropic’s communications team. “Yes, it sometimes makes mistakes, and other agents might identify them, but this isn’t sabotage.”",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+      "source": "TechCrunch AI",
+      "published_at": "2026-11-28T20:45:00+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
       "title": "HDMI to VGA + Audio DAC – My New Favorite!",
       "summary": "This is my new favorite cheap DAC! The video performance isn’t consistent between units, but overall it’s still great for $10 and is compatible with basically everything we do in the retro scene.",
       "url": "https://retrorgb.com/benfi-hdmi-to-vga-audio-dac.html",
@@ -83,19 +109,6 @@
       "article_type": "news"
     },
     {
-      "title": "Copilot Runs on Raspberry Pi, And This Time It’s Local",
-      "summary": "Under the hood is the GitHub Copilot command-line interface , running natively on the Raspberry Pi. Copilot supports local AI models instead of using paid APIs.",
-      "url": "https://hackaday.com/2026/11/28/copilot-runs-on-raspberry-pi-and-this-time-its-local",
-      "source": "Hackaday",
-      "published_at": "2026-11-29T03:00:34+00:00",
-      "category": "hardware",
-      "tags": [
-        "hardware",
-        "maker"
-      ],
-      "article_type": "news"
-    },
-    {
       "title": "CardPointers updated for iOS 27 with Siri AI, automatic offer syncing, more [Save 50%]",
       "summary": "9to5Mac readers can save 50% on CardPointers and get a $200 Savings Card as a sign-up bonus. I’ve used the app for a long time, and it’s a great example of an app that respects Apple’s platforms and is always there with support for new platform features.",
       "url": "https://9to5mac.com/2026/11/28/cardpointers-updated-for-ios-27-with-siri-ai-automatic-offer-syncing-and-much-more",
@@ -105,6 +118,19 @@
       "tags": [
         "apple",
         "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "ESP32 DevKit Becomes Retro-Style Desk Gadget",
+      "summary": "Though this project only pretends to use one, we’ve always been suckers for vaccum fluorescent displays . On the other hand, the overall form factor of the phosphor-less Phosphor reminds us of a nother desk display we saw a while back.",
+      "url": "https://hackaday.com/2026/11/28/esp32-devkit-becomes-retro-style-desk-gadget",
+      "source": "Hackaday",
+      "published_at": "2026-11-29T06:00:01+00:00",
+      "category": "retro_computing",
+      "tags": [
+        "hardware",
+        "maker"
       ],
       "article_type": "news"
     },
