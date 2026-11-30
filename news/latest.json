@@ -1,9 +1,35 @@
 {
   "schema_version": 2,
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T07:42:48Z",
-  "count": 12,
+  "generated_at": "2026-11-30T16:12:27Z",
+  "count": 22,
   "articles": [
+    {
+      "title": "The first itch.io Showcase featured lots of great indie games - here's the full rundown",
+      "summary": "The first itch.io Showcase went out on 29 November, with over 70 indie games from developers across more than 40 countries. There's already plenty to try on Linux!",
+      "url": "https://www.gamingonlinux.com/2026/11/the-first-itch-io-showcase-featured-lots-of-great-indie-games-heres-the-full-rundown",
+      "source": "GamingOnLinux",
+      "published_at": "2026-11-30T10:16:38+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "summary": "In his latest essay advocating for pacing the development of AI, Anthropic CEO Dario Amodei said the AI lab has delayed the pre-training of its next model by at least six weeks, from November to January, to gain time to “improve the security guarding its model weights and the quality of its alignment.”",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier",
+      "source": "TechCrunch AI",
+      "published_at": "2026-11-30T15:59:45+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
     {
       "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
       "summary": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April .",
@@ -31,11 +57,37 @@
       "article_type": "news"
     },
     {
-      "title": "Pneumatically-Morphing Display Makes Waves",
-      "summary": "The pneumatic design is functionally the same as in previous iterations : the display is made up of a matrix of cavities multiplexed to vacuum control lines by a set of pneumatic transistors .",
-      "url": "https://hackaday.com/2026/11/29/pneumatically-morphing-display-makes-waves",
+      "title": "iOS 27.3’s powerful recap feature is getting more upgrades soon, per leak",
+      "summary": "iOS 27.3 and watchOS 27.3 add a powerful Siri Recap feature on compatible hardware, and a leak reveals how Apple already plans to upgrade it.",
+      "url": "https://9to5mac.com/2026/11/30/ios-27-3s-powerful-recap-feature-is-getting-more-upgrades-soon-per-leak",
+      "source": "9to5Mac",
+      "published_at": "2026-11-30T15:16:19+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Fairphone starts rolling out Android 17 today, its ‘fastest’ rollout to date",
+      "summary": "Detailed on a support page , Fairphone’s Android 17 update roadmap starts today with the update now rolling out to Fairphone 6 and Fairphone 6+.",
+      "url": "https://9to5google.com/2026/11/30/fairphone-android-17-update",
+      "source": "9to5Google",
+      "published_at": "2026-11-30T15:15:00+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Teardown: Audiovox MVX-450",
+      "summary": "This Audiovox MVX-450 from 1995 is a perfect example. While it admittedly doesn’t pack in a fraction of the capability present in a modern smartphone, and in truth is pretty simplistic even when compared to the “dumb phones” of the early 2000s, it’s a perfectly capable mobile telephone.",
+      "url": "https://hackaday.com/2026/11/30/teardown-audiovox-mvx-450",
       "source": "Hackaday",
-      "published_at": "2026-11-30T06:00:17+00:00",
+      "published_at": "2026-11-30T15:00:41+00:00",
       "category": "hardware",
       "tags": [
         "hardware",
@@ -44,15 +96,93 @@
       "article_type": "news"
     },
     {
-      "title": "ESP32-Powered Alarm Clock Gets A Comprehensive 2.0 Upgrade",
-      "summary": "[Mike Gassman] had an alarm clock, but his wife didn’t like the brightness or the sound. Thus, he set about building a more suitable replacement to fit his needs.",
-      "url": "https://hackaday.com/2026/11/29/esp32-powered-alarm-clock-gets-a-comprehensive-2-0-upgrade",
-      "source": "Hackaday",
-      "published_at": "2026-11-30T03:00:39+00:00",
+      "title": "Team Cherry (Hollow Knight) launches a publishing label with three new games coming to Linux",
+      "summary": "Team Cherry is getting into publishing with Team Cherry Presents, a new label that will release three games from indie developers. All three are already up for wishlisting on Steam and list Native Linux support, with release dates still to be announced.",
+      "url": "https://www.gamingonlinux.com/2026/11/team-cherry-hollow-knight-launches-a-publishing-label-with-three-new-games-coming-to-linux",
+      "source": "GamingOnLinux",
+      "published_at": "2026-11-30T09:22:00+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "summary": "We’re introducing a new setting that gives you more granular control over your data. With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+      "source": "Google AI Blog",
+      "published_at": "2026-11-30T15:00:00+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Best Apple Cyber Monday deals: Black Apple Watch Ultra 4, AirPods, MacBook Air, AirTag 2, more",
+      "summary": "Those deals join M5 MacBook Air at a wild $400 off , MacBook Neo from $599 at $100 off , the 2026 AirTag 2 at $18 , the best price of the year on the iPhone Duo-ready Apple Pencil (USB-C) at $49 , loads of charger and accessory deals, and much more.",
+      "url": "https://9to5mac.com/2026/11/30/best-2026-apple-cyber-monday-deals",
+      "source": "9to5Mac",
+      "published_at": "2026-11-30T13:53:13+00:00",
       "category": "hardware",
       "tags": [
-        "hardware",
-        "maker"
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Best Cyber Monday deals: Google, Samsung, new Kindles, Echo, Anker, more",
+      "summary": "If you’re looking to upgrade your setup with a robotic cleaning system, Roborock should be your first choice – its models are easily some of the best out there and you can now score giant Black Friday deals at up to $1,610 off its ultra-intelligent 2026 releases.",
+      "url": "https://9to5google.com/2026/11/30/best-cyber-monday-deals-google-samsung-kindle-echo",
+      "source": "9to5Google",
+      "published_at": "2026-11-30T14:01:14+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Fans of XCOM really need to check out Cyber Knights: Flashpoint, with a big update and discount",
+      "summary": "They've just released a stonking big update to the game bringing a whole new character class with the Drone Pilot. This means the game now has over 60 different class combinations to work through, to really be able to build up an interesting team.",
+      "url": "https://www.gamingonlinux.com/2026/11/fans-of-xcom-really-need-to-check-out-cyber-knights-flashpoint-with-a-big-update-and-discount",
+      "source": "GamingOnLinux",
+      "published_at": "2026-11-30T09:08:57+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
+      "summary": "Anthropic is delaying training for its next generation of AI models and moving more than 100 specialists into safety teams. CEO Dario Amodei is also proposing five principles for binding AI legislation, including mandatory waiting periods to slow self-improving AI.",
+      "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation",
+      "source": "The Decoder",
+      "published_at": "2026-11-30T14:55:18+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "The awesome looking vehicle combat game FUMES just added a big \"kinda\" Rally update",
+      "summary": "\"FUMES is a single-player and online co-op game inspired by the golden era of vehicular combat genre. Straight-forward, fast paced, intense gameplay. Get into the car, slap some weapons on and cruise twisted wastes.",
+      "url": "https://www.gamingonlinux.com/2026/11/the-awesome-looking-vehicle-combat-game-fumes-just-added-a-big-kinda-rally-update",
+      "source": "GamingOnLinux",
+      "published_at": "2026-11-30T08:57:51+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
       ],
       "article_type": "news"
     },
@@ -83,6 +213,19 @@
       "article_type": "research"
     },
     {
+      "title": "iPod Nano Can Finally Run iOS",
+      "summary": "The project uses iOS with a modified kernel. Memory compression helps it run within the iPod nano's 64MB of RAM, while a graphics chip shared with the second-generation iPod touch allows hardware acceleration.",
+      "url": "https://www.macrumors.com/2026/11/29/ipod-nano-can-finally-run-ios",
+      "source": "MacRumors",
+      "published_at": "2026-11-29T18:10:38+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
       "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
       "summary": "AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where external untrusted data can legitimately determine their next action.",
       "url": "https://arxiv.org/abs/2611.35150",
@@ -97,30 +240,17 @@
       "article_type": "research"
     },
     {
-      "title": "iPod Nano Can Finally Run iOS",
-      "summary": "The project uses iOS with a modified kernel. Memory compression helps it run within the iPod nano's 64MB of RAM, while a graphics chip shared with the second-generation iPod touch allows hardware acceleration.",
-      "url": "https://www.macrumors.com/2026/11/29/ipod-nano-can-finally-run-ios",
-      "source": "MacRumors",
-      "published_at": "2026-11-29T18:10:38+00:00",
-      "category": "ios",
+      "title": "FreeRDP 3.34 Adds Experimental AV2 & HEVC Codec Support",
+      "summary": "FreeRDP 3.34 is out today as a major update to this open-source Remote Desktop Protocol (RDP) implementation that works across platforms with both client and server functionality.",
+      "url": "https://www.phoronix.com/news/FreeRDP-3.34-Released",
+      "source": "Phoronix",
+      "published_at": "2026-11-30T07:57:46-05:00",
+      "category": "linux",
       "tags": [
-        "apple",
-        "devices"
+        "linux",
+        "open-source"
       ],
       "article_type": "news"
-    },
-    {
-      "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
-      "summary": "We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfer to BrowseComp-Plus (BC+, 830 questions).",
-      "url": "https://arxiv.org/abs/2611.35156",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-11-30T00:00:00-05:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "research"
-      ],
-      "article_type": "research"
     },
     {
       "title": "JetBrains IDEs now use GPU rendering by default on Wayland",
