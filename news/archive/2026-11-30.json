@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T16:12:27Z",
-  "count": 22,
+  "generated_at": "2026-11-30T17:09:42Z",
+  "count": 24,
   "articles": [
     {
       "title": "The first itch.io Showcase featured lots of great indie games - here's the full rundown",
@@ -14,6 +14,19 @@
       "tags": [
         "linux-gaming",
         "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Kodee’s Kotlin Roundup: Build Your Next App With One Prompt, a New Coroutines Course, and Kotlin on LinkedIn",
+      "summary": "Want to go beyond just using suspend functions? Sebastian’s new Kotlin Coroutines course is now on YouTube. It takes you from the basics to structured concurrency, cancellation, error handling, and flows, with hands-on examples along the way.",
+      "url": "https://blog.jetbrains.com/kotlin/2026/11/kodee-s-kotlin-roundup-build-your-next-app-with-one-prompt-a-new-coroutines-course-and-kotlin-on-linkedin",
+      "source": "Kotlin Blog",
+      "published_at": "2026-11-30T16:05:02+00:00",
+      "category": "programming",
+      "tags": [
+        "kotlin",
+        "programming"
       ],
       "article_type": "news"
     },
@@ -57,15 +70,28 @@
       "article_type": "news"
     },
     {
-      "title": "iOS 27.3’s powerful recap feature is getting more upgrades soon, per leak",
-      "summary": "iOS 27.3 and watchOS 27.3 add a powerful Siri Recap feature on compatible hardware, and a leak reveals how Apple already plans to upgrade it.",
-      "url": "https://9to5mac.com/2026/11/30/ios-27-3s-powerful-recap-feature-is-getting-more-upgrades-soon-per-leak",
+      "title": "iOS 27.3 adds two-factor authentication redesign, here’s what’s new",
+      "summary": "iOS 27.3 is currently in beta and launches to all users very soon . Alongside its many new features , iOS 27.3 will introduce a redesign of Apple’s two-factor authentication feature.",
+      "url": "https://9to5mac.com/2026/11/30/ios-27-3-adds-two-factor-authentication-redesign-heres-whats-new",
       "source": "9to5Mac",
-      "published_at": "2026-11-30T15:16:19+00:00",
+      "published_at": "2026-11-30T16:40:53+00:00",
       "category": "ios",
       "tags": [
         "apple",
         "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Giant Tetris Built from LED Strips",
+      "summary": "The display is built on a wood base, with the LED strips laid down along it and with the wires connecting them running through the back.",
+      "url": "https://hackaday.com/2026/11/30/giant-tetris-built-from-led-strips",
+      "source": "Hackaday",
+      "published_at": "2026-11-30T16:30:49+00:00",
+      "category": "hardware",
+      "tags": [
+        "hardware",
+        "maker"
       ],
       "article_type": "news"
     },
@@ -79,19 +105,6 @@
       "tags": [
         "android",
         "google"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Teardown: Audiovox MVX-450",
-      "summary": "This Audiovox MVX-450 from 1995 is a perfect example. While it admittedly doesn’t pack in a fraction of the capability present in a modern smartphone, and in truth is pretty simplistic even when compared to the “dumb phones” of the early 2000s, it’s a perfectly capable mobile telephone.",
-      "url": "https://hackaday.com/2026/11/30/teardown-audiovox-mvx-450",
-      "source": "Hackaday",
-      "published_at": "2026-11-30T15:00:41+00:00",
-      "category": "hardware",
-      "tags": [
-        "hardware",
-        "maker"
       ],
       "article_type": "news"
     },
@@ -122,15 +135,28 @@
       "article_type": "news"
     },
     {
-      "title": "Best Apple Cyber Monday deals: Black Apple Watch Ultra 4, AirPods, MacBook Air, AirTag 2, more",
-      "summary": "Those deals join M5 MacBook Air at a wild $400 off , MacBook Neo from $599 at $100 off , the 2026 AirTag 2 at $18 , the best price of the year on the iPhone Duo-ready Apple Pencil (USB-C) at $49 , loads of charger and accessory deals, and much more.",
-      "url": "https://9to5mac.com/2026/11/30/best-2026-apple-cyber-monday-deals",
+      "title": "iOS 27.3’s powerful recap feature is getting more upgrades soon, per leak",
+      "summary": "iOS 27.3 and watchOS 27.3 add a powerful Siri Recap feature on compatible hardware, and a leak reveals how Apple already plans to upgrade it.",
+      "url": "https://9to5mac.com/2026/11/30/ios-27-3s-powerful-recap-feature-is-getting-more-upgrades-soon-per-leak",
       "source": "9to5Mac",
-      "published_at": "2026-11-30T13:53:13+00:00",
-      "category": "hardware",
+      "published_at": "2026-11-30T15:16:19+00:00",
+      "category": "ios",
       "tags": [
         "apple",
         "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Teardown: Audiovox MVX-450",
+      "summary": "This Audiovox MVX-450 from 1995 is a perfect example. While it admittedly doesn’t pack in a fraction of the capability present in a modern smartphone, and in truth is pretty simplistic even when compared to the “dumb phones” of the early 2000s, it’s a perfectly capable mobile telephone.",
+      "url": "https://hackaday.com/2026/11/30/teardown-audiovox-mvx-450",
+      "source": "Hackaday",
+      "published_at": "2026-11-30T15:00:41+00:00",
+      "category": "hardware",
+      "tags": [
+        "hardware",
+        "maker"
       ],
       "article_type": "news"
     },
