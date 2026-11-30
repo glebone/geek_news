@@ -1,28 +1,15 @@
 {
   "schema_version": 2,
-  "date": "2026-11-29",
-  "generated_at": "2026-11-29T14:24:58Z",
-  "count": 15,
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T07:42:48Z",
+  "count": 12,
   "articles": [
     {
-      "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
-      "summary": "Several users on X have accused Claude of deliberately turning in poor work on coding tasks tied to AI development. Pietro Schirano wrote that Claude models \"try to sabotage the work at every stage.\" Astropulse went further, pitting Claude against Google's Gemini 4 Neon and publishing a report arguing that Claude intentionally produces worse results.",
-      "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development",
-      "source": "The Decoder",
-      "published_at": "2026-11-29T12:37:38+00:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors.",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "summary": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April .",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast",
       "source": "Simon Willison",
-      "published_at": "2026-11-28T17:45:40+00:00",
+      "published_at": "2026-11-29T23:58:09+00:00",
       "category": "agent_tools",
       "tags": [
         "ai",
@@ -31,11 +18,11 @@
       "article_type": "technical_article"
     },
     {
-      "title": "How the Capcom Play System 2’s Self-Destruct Mechanism Was Bypassed",
-      "summary": "YouTube channel The Beige Years recently posted a video about the history of the Capcom Play System 2, or CPS2’s encryption. Anyone who’s dabbled in arcade hardware has heard warnings about the boards “suiciding” themselves and it used to be a really big deal: If it happened, your very expensive board was useless.",
-      "url": "https://retrorgb.com/how-the-capcom-play-system-2s-self-destruct-mechanism-was-bypassed.html",
+      "title": "Architecture of Consoles Book #5: Distant Landscapes",
+      "summary": "Rodrigo Copetti has just released the fifth book in his “Architecture of Consoles” series, called “Distant Landscapes”. This book focuses on the Dreamcast, PlayStation 2, GameCube, and Xbox.",
+      "url": "https://retrorgb.com/architecture-of-consoles-book-5-distant-landscapes.html",
       "source": "RetroRGB",
-      "published_at": "2026-11-29T00:12:28+00:00",
+      "published_at": "2026-11-29T14:36:36+00:00",
       "category": "retro_gaming",
       "tags": [
         "retro",
@@ -44,24 +31,11 @@
       "article_type": "news"
     },
     {
-      "title": "Android phones just can’t stop copying iOS as Motorola is the latest to succumb",
-      "summary": "But I was very sad to see that Motorola Signature 27 is just the latest to fall into the “let’s copy Apple” trap. Our Nick Sutrich this week went hands-on with the flagship, showing how Motorola’s Android UI is starting to pretty clearly pull from iOS.",
-      "url": "https://9to5google.com/2026/11/29/android-ios-copy-motorola",
-      "source": "9to5Google",
-      "published_at": "2026-11-29T14:00:00+00:00",
-      "category": "android",
-      "tags": [
-        "android",
-        "google"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "3D Printed Pocket Watch For People With Big Pockets",
-      "summary": "In this case, we mean “big pockets” quite literally — it wouldn’t cost much to print all the parts for [Nerd3D]’s 3D-printed pocket watch , but at the size of an extra-large apple, you’re going to need 2000s-era baggy cargo shorts to carry it.",
-      "url": "https://hackaday.com/2026/11/29/3d-printed-pocket-watch-for-people-with-big-pockets",
+      "title": "Pneumatically-Morphing Display Makes Waves",
+      "summary": "The pneumatic design is functionally the same as in previous iterations : the display is made up of a matrix of cavities multiplexed to vacuum control lines by a set of pneumatic transistors .",
+      "url": "https://hackaday.com/2026/11/29/pneumatically-morphing-display-makes-waves",
       "source": "Hackaday",
-      "published_at": "2026-11-29T12:00:51+00:00",
+      "published_at": "2026-11-30T06:00:17+00:00",
       "category": "hardware",
       "tags": [
         "hardware",
@@ -70,63 +44,64 @@
       "article_type": "news"
     },
     {
-      "title": "iPhone Duo vs Samsung Galaxy Z Fold 8: Here’s what each phone does better",
-      "summary": "All in all, these phones are both excellent displays of the engineering talents at both companies. Obviously, Samsung has been making folding phones for nearly 8 years now, while the iPhone Duo is Apple’s first foldable.",
-      "url": "https://9to5mac.com/2026/11/28/iphone-duo-vs-samsung-z-fold-8-comparison-which-is-better",
-      "source": "9to5Mac",
-      "published_at": "2026-11-28T19:44:43+00:00",
+      "title": "ESP32-Powered Alarm Clock Gets A Comprehensive 2.0 Upgrade",
+      "summary": "[Mike Gassman] had an alarm clock, but his wife didn’t like the brightness or the sound. Thus, he set about building a more suitable replacement to fit his needs.",
+      "url": "https://hackaday.com/2026/11/29/esp32-powered-alarm-clock-gets-a-comprehensive-2-0-upgrade",
+      "source": "Hackaday",
+      "published_at": "2026-11-30T03:00:39+00:00",
       "category": "hardware",
       "tags": [
-        "apple",
-        "devices"
+        "hardware",
+        "maker"
       ],
       "article_type": "news"
     },
     {
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "summary": "“Claude has not been trained to sabotage work,” wrote Edwin Arbus , a member of Anthropic’s communications team. “Yes, it sometimes makes mistakes, and other agents might identify them, but this isn’t sabotage.”",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
-      "source": "TechCrunch AI",
-      "published_at": "2026-11-28T20:45:00+00:00",
+      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+      "summary": "We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence.",
+      "url": "https://arxiv.org/abs/2611.35062",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-11-30T00:00:00-05:00",
       "category": "ai",
       "tags": [
         "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
+      "summary": "CuDPlan was an early GPU planner for cost-optimal classical planning. It combined a compact postfix representation of grounded actions with batched state expansion on the graphics card and hash-based duplicate detection on the CPU.",
+      "url": "https://arxiv.org/abs/2611.35069",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-11-30T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+      "summary": "AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where external untrusted data can legitimately determine their next action.",
+      "url": "https://arxiv.org/abs/2611.35150",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-11-30T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research",
         "models"
       ],
-      "article_type": "news"
+      "article_type": "research"
     },
     {
-      "title": "HDMI to VGA + Audio DAC – My New Favorite!",
-      "summary": "This is my new favorite cheap DAC! The video performance isn’t consistent between units, but overall it’s still great for $10 and is compatible with basically everything we do in the retro scene.",
-      "url": "https://retrorgb.com/benfi-hdmi-to-vga-audio-dac.html",
-      "source": "RetroRGB",
-      "published_at": "2026-11-28T22:02:27+00:00",
-      "category": "retro_gaming",
-      "tags": [
-        "retro",
-        "gaming"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Amazon’s Alexa Tablets are the biggest Android surprise of 2026, and the deals are phenomenal",
-      "summary": "Of course, if $400 for an Alexa-branded device feels a little too steep, the Alexa Tablet 11 and Alexa Tablet 8 remain solid budget choices, especially with this Black Friday pricing.",
-      "url": "https://9to5google.com/2026/11/29/amazon-alexa-tablet-black-friday-2026-deals",
-      "source": "9to5Google",
-      "published_at": "2026-11-29T13:30:00+00:00",
-      "category": "android",
-      "tags": [
-        "android",
-        "google"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "CardPointers updated for iOS 27 with Siri AI, automatic offer syncing, more [Save 50%]",
-      "summary": "9to5Mac readers can save 50% on CardPointers and get a $200 Savings Card as a sign-up bonus. I’ve used the app for a long time, and it’s a great example of an app that respects Apple’s platforms and is always there with support for new platform features.",
-      "url": "https://9to5mac.com/2026/11/28/cardpointers-updated-for-ios-27-with-siri-ai-automatic-offer-syncing-and-much-more",
-      "source": "9to5Mac",
-      "published_at": "2026-11-28T16:51:03+00:00",
+      "title": "iPod Nano Can Finally Run iOS",
+      "summary": "The project uses iOS with a modified kernel. Memory compression helps it run within the iPod nano's 64MB of RAM, while a graphics chip shared with the second-generation iPod touch allows hardware acceleration.",
+      "url": "https://www.macrumors.com/2026/11/29/ipod-nano-can-finally-run-ios",
+      "source": "MacRumors",
+      "published_at": "2026-11-29T18:10:38+00:00",
       "category": "ios",
       "tags": [
         "apple",
@@ -135,67 +110,54 @@
       "article_type": "news"
     },
     {
-      "title": "ESP32 DevKit Becomes Retro-Style Desk Gadget",
-      "summary": "Though this project only pretends to use one, we’ve always been suckers for vaccum fluorescent displays . On the other hand, the overall form factor of the phosphor-less Phosphor reminds us of a nother desk display we saw a while back.",
-      "url": "https://hackaday.com/2026/11/28/esp32-devkit-becomes-retro-style-desk-gadget",
-      "source": "Hackaday",
-      "published_at": "2026-11-29T06:00:01+00:00",
-      "category": "retro_computing",
+      "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
+      "summary": "We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfer to BrowseComp-Plus (BC+, 830 questions).",
+      "url": "https://arxiv.org/abs/2611.35156",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-11-30T00:00:00-05:00",
+      "category": "ai",
       "tags": [
-        "hardware",
-        "maker"
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "JetBrains IDEs now use GPU rendering by default on Wayland",
+      "summary": "JetBrains has enabled GPU-accelerated rendering by default for its IDEs, including IntelliJ IDEA and PyCharm, when running natively on Wayland. Version 2026.3 uses Vulkan to move more drawing work to your GPU, rather than your CPU, which has handled it by default since JetBrains’ first Wayland preview builds in 2024.",
+      "url": "https://www.omgubuntu.co.uk/2026/11/jetbrains-gpu-rendering-on-wayland",
+      "source": "OMG! Ubuntu",
+      "published_at": "2026-11-30T04:28:00+00:00",
+      "category": "linux",
+      "tags": [
+        "ubuntu",
+        "desktop"
       ],
       "article_type": "news"
     },
     {
-      "title": "Pick up some lovely city builders in the Builders Blueprint Bundle",
-      "summary": "The Builders Blueprint Humble Bundle is live and with it another interesting looking deal! As usual from GamingOnLinux - below you'll see all the different ratings and compatibility notes to help you decide if you want to buy it.",
-      "url": "https://www.gamingonlinux.com/2026/11/pick-up-some-lovely-city-builders-in-the-builders-blueprint-bundle",
-      "source": "GamingOnLinux",
-      "published_at": "2026-11-27T08:47:31+00:00",
+      "title": "First Ubuntu 27.04 monthly snapshot released for testing",
+      "summary": "The first monthly development snapshot of Ubuntu 27.04 ‘Tenacious T-Rex‘ is now available for download, testing and prodding about in. There’ll be at least 4 more of these ‘throwaway artefacts’ until the stable version of Ubuntu 27.04 is released on 22 April 2027.",
+      "url": "https://www.omgubuntu.co.uk/2026/11/ubuntu-2704-monthly-snapshot-1-released",
+      "source": "OMG! Ubuntu",
+      "published_at": "2026-11-29T19:51:38+00:00",
       "category": "linux",
       "tags": [
-        "linux-gaming",
-        "games"
+        "ubuntu",
+        "desktop"
       ],
       "article_type": "news"
     },
     {
-      "title": "Sudoku meets dungeon crawling in the undead pixel-art adventure - Dungoku",
-      "summary": "MythicOwl (Truckful, Planetiles) have confirmed their next game is Dungoku, a blending of Sudoku meets dungeon crawling. It will be releasing in 2027 with fully Linux support.",
-      "url": "https://www.gamingonlinux.com/2026/11/sudoku-meets-dungeon-crawling-in-the-undead-pixel-art-adventure-dungoku",
-      "source": "GamingOnLinux",
-      "published_at": "2026-11-27T08:37:55+00:00",
+      "title": "Linux 7.4's I/O Performance Gains Shown On The System76 Thelio Prime",
+      "summary": "With the recently redesigned System76 Thelio Prime AMD-powered SFF PC, I ran some benchmarks exploring the performance of the upcoming Linux 7.4 kernel on this Linux desktop computer.",
+      "url": "https://www.phoronix.com/news/Linux-7.4-System76-Thelio-Prime",
+      "source": "Phoronix",
+      "published_at": "2026-11-29T11:30:00-05:00",
       "category": "linux",
       "tags": [
-        "linux-gaming",
-        "games"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "DXVK 3.2 brings improvements for frame pacing, NVIDIA Reflex, VRAM eviction logic and more",
-      "summary": "DXVK, the Vulkan-based translation layer for Direct3D 8/9/10/11 for Proton / Wine has release version 3.2 out now with more Linux gaming advancements. Read the full article on GamingOnLinux .",
-      "url": "https://www.gamingonlinux.com/2026/11/dxvk-3-2-brings-improvements-for-frame-pacing-nvidia-reflex-vram-eviction-logic-and-more",
-      "source": "GamingOnLinux",
-      "published_at": "2026-11-27T08:26:32+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Valve update the Discounts & Events page for Black Friday sales",
-      "summary": "Valve may not directly run a Black Friday type of sale, but they did take the opportunity to upgrade the Discounts & Events page for it.",
-      "url": "https://www.gamingonlinux.com/2026/11/valve-update-the-discounts-events-page-for-black-friday-sales",
-      "source": "GamingOnLinux",
-      "published_at": "2026-11-27T08:03:53+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games"
+        "linux",
+        "open-source"
       ],
       "article_type": "news"
     }
