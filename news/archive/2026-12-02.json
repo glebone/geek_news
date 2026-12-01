@@ -1,0 +1,335 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-02",
+  "generated_at": "2026-12-01T23:11:38Z",
+  "count": 25,
+  "articles": [
+    {
+      "title": "Build a .NET decision agent with Microsoft Agent Framework and Foundry",
+      "summary": "Build a .NET agent that uses Microsoft-Decision-1.1 to classify support tickets, return typed results, and run in Microsoft Foundry Hosted Agents without a conversational model.",
+      "url": "https://devblogs.microsoft.com/dotnet/build-a-decisionpowered-dotnet-agent-with-microsoft-agent-framework-and-microsoft-foundry",
+      "source": "dotnet Blog",
+      "published_at": "2026-12-01T18:00:00+00:00",
+      "category": "programming",
+      "tags": [
+        "dotnet",
+        "programming"
+      ],
+      "article_type": "technical_article"
+    },
+    {
+      "title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
+      "summary": "Until now, Mistral only offered embedding models through its API. The most recent was Codestral Embed for source code, released in May 2025. Clipstral is Mistral's first open embedding model and its first multimodal one.",
+      "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size",
+      "source": "The Decoder",
+      "published_at": "2026-12-01T21:12:55+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Claude Code v2.1.334",
+      "summary": "Added a search box to /model when the list has more than 25 models, matching names and model IDs; press ↓ for s and number keys ( #99239 ) ( #107237 ).",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+      "source": "Claude Code",
+      "published_at": "2026-12-01T22:12:28+00:00",
+      "category": "agent_tools",
+      "tags": [
+        "claude-code",
+        "ai-coding"
+      ],
+      "article_type": "release"
+    },
+    {
+      "title": "USB Data Blocker Adapter",
+      "summary": "In the past few years, I’ve found myself powering a lot from my PC’s USB ports and sometimes run into issues where I need power, but don’t want data.",
+      "url": "https://retrorgb.com/usb-data-blocker-adapter.html",
+      "source": "RetroRGB",
+      "published_at": "2026-11-30T23:03:16+00:00",
+      "category": "retro_gaming",
+      "tags": [
+        "retro",
+        "gaming"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Pixel 11 Pro HiLight getting ‘Priority notifications’ with Android 17 QPR3",
+      "summary": "The habit I’ve adopted is using the AOD during work hours (at my desk with a phone stand) and placing my Pixel 11 Pro face down when winding down.",
+      "url": "https://9to5google.com/2026/12/01/pixel-11-hilight-priority-notifications",
+      "source": "9to5Google",
+      "published_at": "2026-12-01T22:30:28+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Report: iPhone Duo outsold Samsung’s flagship foldables by 37% in its third week",
+      "summary": "While the iPhone Duo lagged behind two Samsung foldables during their respective first two weeks, it took the lead in weekly sales in its third week.",
+      "url": "https://9to5mac.com/2026/12/01/report-iphone-duo-outsold-samsungs-flagship-foldables-by-37-in-its-third-week",
+      "source": "9to5Mac",
+      "published_at": "2026-12-01T21:22:35+00:00",
+      "category": "hardware",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "A 3D Printed Microscope Stage For Accurate Motion",
+      "summary": "The precision build combines 3D-printed parts with off-the-shelf bearings to create a microscope stage capable of precise movement. The stage uses a NEMA 11 stepper motor, which drives an M3 lead screw through a set of 3D-printed gears.",
+      "url": "https://hackaday.com/2026/12/01/a-3d-printed-microscope-stage-for-accurate-motion",
+      "source": "Hackaday",
+      "published_at": "2026-12-01T21:00:57+00:00",
+      "category": "hardware",
+      "tags": [
+        "hardware",
+        "maker"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Amazon pitches open-weight model Ergo against China's top AI, but restricts resellers above $20 million",
+      "summary": "Only then can it offer Ergo or modified versions as part of that service. Internal use and deployment in a company's own products or services outside of \"Model as a Service\" are unaffected.",
+      "url": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million",
+      "source": "The Decoder",
+      "published_at": "2026-12-01T20:34:41+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Here’s everything new in Android 17 QPR3 Beta 5 [Gallery]",
+      "summary": "Over the coming hours, we’ll dive into all of Android 17 QPR3 Beta 5’s new features and every single change. (The newest updates will be at the top of this list.",
+      "url": "https://9to5google.com/2026/12/01/android-17-qpr3-beta-5-everything-new",
+      "source": "9to5Google",
+      "published_at": "2026-12-01T22:19:56+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Android 17 QPR3 Beta 5 rolling out for Pixel",
+      "summary": "Report issues via the Android Beta Feedback app on Pixel devices. Access it from the application drawer or Quick Settings to file bugs in Google’s issue tracker.",
+      "url": "https://9to5google.com/2026/12/01/android-17-qpr3-beta-5-pixel",
+      "source": "9to5Google",
+      "published_at": "2026-12-01T21:41:03+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Third RCs for macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4 rolling out [U]",
+      "summary": "In addition to releasing the third developer betas across multiple OS 27.3 platforms, Apple is rolling out the third developer RCs for macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4.",
+      "url": "https://9to5mac.com/2026/12/01/third-rcs-for-macos-sequoia-15-8-4-and-macos-tahoe-26-7-4-rolling-out",
+      "source": "9to5Mac",
+      "published_at": "2026-12-01T18:08:43+00:00",
+      "category": "macos",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "summary": "Ergo is already geared for coding tasks, but as an open-weight model, it can be trained by enterprises for other long-horizon tasks of their choosing.",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-01T17:45:00+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "macOS 27.3 public beta 3 now available, here’s what to expect",
+      "summary": "Following yesterday’s release of the developer beta, Apple is now rolling out the third public beta of macOS 27.3 ahead of this month’s release. Here’s what to expect.",
+      "url": "https://9to5mac.com/2026/12/01/macos-27-3-beta-3-public-beta-now-available-heres-what-to-expect",
+      "source": "9to5Mac",
+      "published_at": "2026-12-01T18:07:31+00:00",
+      "category": "macos",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Third iOS 27.3 and macOS Golden Gate 27.3 Public Betas Now Available",
+      "summary": "Apple today seeded the third betas of iOS 27.3, iPadOS 27.3, macOS Golden Gate 27.3, tvOS 27.3, and watchOS 27.3 to public beta testers. iOS 27.3 is a major update that adds a Vertical Tabs layout option and Adaptive Dark Mode for Safari.",
+      "url": "https://www.macrumors.com/2026/12/01/ios-27-3-public-beta-3",
+      "source": "MacRumors",
+      "published_at": "2026-12-01T18:06:22+00:00",
+      "category": "macos",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Check out the top Native Linux game releases for November 2026",
+      "summary": "Here's some of the highest-rated Native Linux games released on Steam during November 2026. Helping you to find something interesting to go and play if Native Linux gaming is your thing!",
+      "url": "https://www.gamingonlinux.com/2026/12/check-out-the-top-native-linux-game-releases-for-november-2026",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-01T09:00:27+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Apple releases iOS 27.3 public beta 3, here’s what’s new",
+      "summary": "Apple has released iOS 27.3 public beta 3 for iPhone. The latest update includes more Siri AI changes and new privacy information for iPhone Duo face unlock.",
+      "url": "https://9to5mac.com/2026/12/01/apple-releases-ios-27-3-public-beta-3-heres-whats-new",
+      "source": "9to5Mac",
+      "published_at": "2026-12-01T18:05:03+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Here's the Top 50 most played Steam Deck games for November 2026",
+      "summary": "Another month is down and we're approaching the holiday period - here's what's been most popular on the Steam Deck over November 2026. Read the full article on GamingOnLinux .",
+      "url": "https://www.gamingonlinux.com/2026/12/heres-the-top-50-most-played-steam-deck-games-for-november-2026",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-01T08:30:18+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games",
+        "steam"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Arc Raiders is getting a permanent PvE mode as a map condition",
+      "summary": "The players have spoken, they liked the PvE mode in Arc Raiders enough that it's coming back permanently - as a map condition. This won't satisfy everyone, since at its core the game is designed around the tense PvPvE encounters.",
+      "url": "https://www.gamingonlinux.com/2026/12/arc-raiders-is-getting-a-permanent-pve-mode-as-a-map-condition",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-01T08:18:03+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Valve cancel the February 2027 Next Fest Steam event",
+      "summary": "Oh dear, Valve have gone and cancelled February 2027 Next Fest because they're getting too buried in releases and demos. Read the full article on GamingOnLinux .",
+      "url": "https://www.gamingonlinux.com/2026/12/valve-cancel-the-february-2027-next-fest-steam-event",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-01T08:03:54+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games",
+        "steam"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Selective Verification of Transferred Evidence-Interaction Explanations in Retrieval-Augmented Language Models",
+      "summary": "Passage-deletion effects and interactions in retrieval-augmented generation (RAG) can differ across language-model readers, making direct transfer of evidence-use explanations unreliable. We formulate transfer as selective verification of intervention-defined claims under a limited target-response budget.",
+      "url": "https://arxiv.org/abs/2611.38190",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-01T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "COSMIC Epoch 1.12 Released With Theme Bundles, Other Improvements",
+      "summary": "Following the recent release of Pop!_OS 26.04 LTS and a delay due to the US Thanksgiving holiday, COSMIC Epoch 1.12 is now available for this Rust-based desktop environment.",
+      "url": "https://www.phoronix.com/news/COSMIC-Epoch-1.12",
+      "source": "Phoronix",
+      "published_at": "2026-12-01T12:49:10-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Contingency Planning with Latent World Models under Irreversible Outcomes",
+      "summary": "Latent world models plan in a compact latent space by predicting the outcomes of actions. However, these planners typically judge a plan by one deterministic rollout and its latent distance to the goal.",
+      "url": "https://arxiv.org/abs/2611.38195",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-01T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "Dell XPS 14 Performance With Omarchy vs. Ubuntu Linux",
+      "summary": "In addition to Dell offering Ubuntu 26.04 LTS on their new XPS 14 laptop powered by Intel Panther Lake , new this year is Dell beginning to support the Omarchy Linux distribution on their XPS hardware with usable \"day one\" support.",
+      "url": "https://www.phoronix.com/review/dell-xps-14-omarchy",
+      "source": "Phoronix",
+      "published_at": "2026-12-01T11:27:41-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "What Is a Simulated Respondent Worth? Stretching Survey Budgets with Language Models",
+      "summary": "High-quality surveys are expensive, and language models are increasingly used as simulators to stretch fieldwork budgets. To determine where they save interviews, we measure any simulator in units of real respondents: a simulator is worth $r$ respondents if its predictions match the average accuracy of $r$ random people.",
+      "url": "https://arxiv.org/abs/2611.38214",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-01T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "Miracle-wm 0.12 now supports Compiz-style wobbly windows",
+      "summary": "A wobbly windows plugin has arrived in the latest update to miracle-wm, the Wayland compositor built on Mir offering tiling window management. Miracle-wm creator, Canonical developer Matthew Kosarek, who works on the project in his free time, said Miracle-wm v0.12.0 supports the classic Compiz-style effect in the (entirely optional) wobbly-windows-plugin.",
+      "url": "https://www.omgubuntu.co.uk/2026/11/miracle-wm-adds-support-for-wobbly-windows",
+      "source": "OMG! Ubuntu",
+      "published_at": "2026-11-30T23:01:00+00:00",
+      "category": "linux",
+      "tags": [
+        "ubuntu",
+        "desktop"
+      ],
+      "article_type": "news"
+    }
+  ]
+}
