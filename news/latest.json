@@ -1,41 +1,29 @@
 {
   "schema_version": 2,
-  "date": "2026-11-30",
-  "generated_at": "2026-11-30T17:09:42Z",
-  "count": 24,
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T15:37:25Z",
+  "count": 26,
   "articles": [
     {
-      "title": "The first itch.io Showcase featured lots of great indie games - here's the full rundown",
-      "summary": "The first itch.io Showcase went out on 29 November, with over 70 indie games from developers across more than 40 countries. There's already plenty to try on Linux!",
-      "url": "https://www.gamingonlinux.com/2026/11/the-first-itch-io-showcase-featured-lots-of-great-indie-games-heres-the-full-rundown",
+      "title": "Check out some of the best rated Steam Deck Verified games from November 2026",
+      "summary": "If you're in need of new games for your Steam Deck, here's our monthly look at what released in November 2026 that's Steam Deck Verified.",
+      "url": "https://www.gamingonlinux.com/2026/12/check-out-some-of-the-best-rated-steam-deck-verified-games-from-november-2026",
       "source": "GamingOnLinux",
-      "published_at": "2026-11-30T10:16:38+00:00",
+      "published_at": "2026-12-01T12:37:14+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
-        "games"
+        "games",
+        "steam"
       ],
       "article_type": "news"
     },
     {
-      "title": "Kodee’s Kotlin Roundup: Build Your Next App With One Prompt, a New Coroutines Course, and Kotlin on LinkedIn",
-      "summary": "Want to go beyond just using suspend functions? Sebastian’s new Kotlin Coroutines course is now on YouTube. It takes you from the basics to structured concurrency, cancellation, error handling, and flows, with hands-on examples along the way.",
-      "url": "https://blog.jetbrains.com/kotlin/2026/11/kodee-s-kotlin-roundup-build-your-next-app-with-one-prompt-a-new-coroutines-course-and-kotlin-on-linkedin",
-      "source": "Kotlin Blog",
-      "published_at": "2026-11-30T16:05:02+00:00",
-      "category": "programming",
-      "tags": [
-        "kotlin",
-        "programming"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-      "summary": "In his latest essay advocating for pacing the development of AI, Anthropic CEO Dario Amodei said the AI lab has delayed the pre-training of its next model by at least six weeks, from November to January, to gain time to “improve the security guarding its model weights and the quality of its alignment.”",
-      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier",
+      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "summary": "As countries race to build their own artificial intelligence models and reduce reliance on U.S. and Chinese contenders, the Indian government has led a $27 million seed financing round for Bengaluru-based Soket AI , a 20-person startup pursuing the South Asian nation’s ambitions for sovereign AI.",
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions",
       "source": "TechCrunch AI",
-      "published_at": "2026-11-30T15:59:45+00:00",
+      "published_at": "2026-12-01T08:30:00+00:00",
       "category": "ai",
       "tags": [
         "ai",
@@ -44,38 +32,155 @@
       "article_type": "news"
     },
     {
-      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
-      "summary": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April .",
-      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast",
-      "source": "Simon Willison",
-      "published_at": "2026-11-29T23:58:09+00:00",
+      "title": "Claude Code v2.1.333",
+      "summary": "Self-hosted runner: Added a one-time notice to a subagent resumed by a new Claude Code process, on any runner, that earlier unpushed file changes may be gone.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+      "source": "Claude Code",
+      "published_at": "2026-11-30T22:30:49+00:00",
       "category": "agent_tools",
+      "tags": [
+        "claude-code",
+        "ai-coding"
+      ],
+      "article_type": "release"
+    },
+    {
+      "title": "iOS 27.3: Three new changes just arrived in beta 3",
+      "summary": "iOS 27.3 beta 3 arrived this week , and while it was fairly light on user-facing updates, three new changes have been discovered so far.",
+      "url": "https://9to5mac.com/2026/12/01/ios-27-3-three-new-changes-just-arrived-in-beta-3",
+      "source": "9to5Mac",
+      "published_at": "2026-12-01T15:28:21+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "iOS 27.3 Will Let You Buy App Subscriptions for Groups",
+      "summary": "Apple is preparing to let App Store users buy app subscriptions for groups of up to 100 people, with new developer tools coming in iOS 27.3.",
+      "url": "https://www.macrumors.com/2026/12/01/ios-27-3-subscriptions-for-groups",
+      "source": "MacRumors",
+      "published_at": "2026-12-01T15:22:51+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "What’s new in Android’s November 2026 Google System Updates [U]",
+      "summary": "The monthly “ Google System Release Notes ” primarily detail what’s new in Play services, Play Store, and Play system update across Android phones/tablets, Wear OS, Google/Android TV, Auto, and PC.",
+      "url": "https://9to5google.com/2026/11/30/november-2026-google-system-updates",
+      "source": "9to5Google",
+      "published_at": "2026-12-01T01:55:00+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Early report - Warhammer 40,000: Dawn of War IV on Linux",
+      "summary": "Warhammer 40,000: Dawn of War IV has released for Advanced Access today, with a wider release for everyone on December 3rd. Disclosure: this was a personal purchase.",
+      "url": "https://www.gamingonlinux.com/2026/12/early-report-warhammer-40-000-dawn-of-war-iv-on-linux",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-01T11:56:16+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+      "summary": "With advance access to ChatGPT 6.2 Astra, Humphries was testing the model with some questions he had about primary sources dating back to the time of the Canadian fur trade.",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future",
+      "source": "TechCrunch AI",
+      "published_at": "2026-11-30T20:09:28+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "iOS 27 gave Apple Photos a new feature photographers have long wanted",
+      "summary": "Apple Photos received a lot of welcome improvements in iOS 27, including a full-featured slideshow creator , big improvements for shared albums , a new camera roll-type album , the ability to save a video frame as a photo , and several AI-powered editing tools .",
+      "url": "https://9to5mac.com/2026/12/01/ios-27-gave-apple-photos-a-new-feature-photographers-have-long-wanted",
+      "source": "9to5Mac",
+      "published_at": "2026-12-01T14:53:29+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "What Happened to the Cultivated Meat Revolution?",
+      "summary": "Before this became better understood, cultivated meat thus relied on fetal bovine serum ( FBS ), which as the name says is blood serum drawn from a bovine fetus, generally extracted from a butchered cow.",
+      "url": "https://hackaday.com/2026/12/01/what-happened-to-the-cultivated-meat-revolution",
+      "source": "Hackaday",
+      "published_at": "2026-12-01T15:00:00+00:00",
+      "category": "hardware",
+      "tags": [
+        "hardware",
+        "maker"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "This magnetic wallet for Google Pixel has Android Find Hub built in and actually fits all of your cards [Gallery]",
+      "summary": "Find Hub trackers are everywhere now, with the wallet cards perhaps among the most useful because, after all, losing your wallet is everyone’s nightmare. Lately, though, I’ve been checking out the “LOC8” wallet from Journey, a magnetic wallet that has a Find Hub tracker baked in, and happens to fit my Pixel perfectly too.",
+      "url": "https://9to5google.com/2026/11/30/journey-loc8-android-find-hub-wallet-pixel",
+      "source": "9to5Google",
+      "published_at": "2026-11-30T19:30:00+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Fanatical's Killer Bundle (BundleFestive 2026) is another great deal",
+      "summary": "As part of Fanatical's BundleFestive 2026 event, a new Build your own Killer Bundle is live and it's a good one to grab some extra games.",
+      "url": "https://www.gamingonlinux.com/2026/12/fanaticals-killer-bundle-bundlefestive-2026-is-another-great-deal",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-01T09:55:43+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "summary": "Agents are writing more of our code every day, and every pull request still needs a review before it merges. Human reviewers can’t read every line of that growing volume, so teams are using AI to help.",
+      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+      "source": "GitHub AI",
+      "published_at": "2026-11-30T17:30:00+00:00",
+      "category": "ai",
       "tags": [
         "ai",
         "developer-tools"
       ],
-      "article_type": "technical_article"
-    },
-    {
-      "title": "Architecture of Consoles Book #5: Distant Landscapes",
-      "summary": "Rodrigo Copetti has just released the fifth book in his “Architecture of Consoles” series, called “Distant Landscapes”. This book focuses on the Dreamcast, PlayStation 2, GameCube, and Xbox.",
-      "url": "https://retrorgb.com/architecture-of-consoles-book-5-distant-landscapes.html",
-      "source": "RetroRGB",
-      "published_at": "2026-11-29T14:36:36+00:00",
-      "category": "retro_gaming",
-      "tags": [
-        "retro",
-        "gaming"
-      ],
       "article_type": "news"
     },
     {
-      "title": "iOS 27.3 adds two-factor authentication redesign, here’s what’s new",
-      "summary": "iOS 27.3 is currently in beta and launches to all users very soon . Alongside its many new features , iOS 27.3 will introduce a redesign of Apple’s two-factor authentication feature.",
-      "url": "https://9to5mac.com/2026/11/30/ios-27-3-adds-two-factor-authentication-redesign-heres-whats-new",
+      "title": "Motorola’s Razr Flex shows why Apple opted for the asymmetrical iPhone Duo screen",
+      "summary": "Motorola, in contrast, has opted for rounded corners on both sides of the display. However, when you look at it in open form from the back, I think the reason for Apple’s decision becomes very clear.",
+      "url": "https://9to5mac.com/2026/12/01/motorolas-razr-flex-shows-why-apple-opted-for-the-asymmetrical-iphone-duo-screen",
       "source": "9to5Mac",
-      "published_at": "2026-11-30T16:40:53+00:00",
-      "category": "ios",
+      "published_at": "2026-12-01T13:22:31+00:00",
+      "category": "hardware",
       "tags": [
         "apple",
         "devices"
@@ -83,141 +188,65 @@
       "article_type": "news"
     },
     {
-      "title": "Giant Tetris Built from LED Strips",
-      "summary": "The display is built on a wood base, with the LED strips laid down along it and with the wires connecting them running through the back.",
-      "url": "https://hackaday.com/2026/11/30/giant-tetris-built-from-led-strips",
-      "source": "Hackaday",
-      "published_at": "2026-11-30T16:30:49+00:00",
-      "category": "hardware",
-      "tags": [
-        "hardware",
-        "maker"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Fairphone starts rolling out Android 17 today, its ‘fastest’ rollout to date",
-      "summary": "Detailed on a support page , Fairphone’s Android 17 update roadmap starts today with the update now rolling out to Fairphone 6 and Fairphone 6+.",
-      "url": "https://9to5google.com/2026/11/30/fairphone-android-17-update",
-      "source": "9to5Google",
-      "published_at": "2026-11-30T15:15:00+00:00",
-      "category": "android",
-      "tags": [
-        "android",
-        "google"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Team Cherry (Hollow Knight) launches a publishing label with three new games coming to Linux",
-      "summary": "Team Cherry is getting into publishing with Team Cherry Presents, a new label that will release three games from indie developers. All three are already up for wishlisting on Steam and list Native Linux support, with release dates still to be announced.",
-      "url": "https://www.gamingonlinux.com/2026/11/team-cherry-hollow-knight-launches-a-publishing-label-with-three-new-games-coming-to-linux",
+      "title": "Minecraft Dungeons II is now Verified on Steam Deck and Steam Machine",
+      "summary": "Minecraft Dungeons II was just updated with a big patch and DLC, and thanks to that it's also now Verified on Steam Deck and Steam Machine.",
+      "url": "https://www.gamingonlinux.com/2026/12/minecraft-dungeons-ii-is-now-verified-on-steam-deck-and-steam-machine",
       "source": "GamingOnLinux",
-      "published_at": "2026-11-30T09:22:00+00:00",
+      "published_at": "2026-12-01T09:46:08+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
-        "games"
+        "games",
+        "steam"
       ],
       "article_type": "news"
     },
     {
-      "title": "We're rolling out a new model training control for Search Services History.",
-      "summary": "We’re introducing a new setting that gives you more granular control over your data. With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
-      "source": "Google AI Blog",
-      "published_at": "2026-11-30T15:00:00+00:00",
-      "category": "ai",
+      "title": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
+      "summary": "Starting February 1, 2027, GitHub will reject OAuth authorization requests that use a redirect URI containing a URL fragment. If your app’s callback URL includes a fragment, remove it now to avoid disruption.",
+      "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+      "source": "GitHub Changelog",
+      "published_at": "2026-11-30T23:04:03+00:00",
+      "category": "agent_tools",
       "tags": [
-        "ai",
+        "github",
+        "developer-tools"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+      "summary": "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).",
+      "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+      "source": "GitHub Changelog",
+      "published_at": "2026-11-30T21:12:27+00:00",
+      "category": "agent_tools",
+      "tags": [
+        "github",
+        "developer-tools",
         "models"
       ],
       "article_type": "news"
     },
     {
-      "title": "iOS 27.3’s powerful recap feature is getting more upgrades soon, per leak",
-      "summary": "iOS 27.3 and watchOS 27.3 add a powerful Siri Recap feature on compatible hardware, and a leak reveals how Apple already plans to upgrade it.",
-      "url": "https://9to5mac.com/2026/11/30/ios-27-3s-powerful-recap-feature-is-getting-more-upgrades-soon-per-leak",
-      "source": "9to5Mac",
-      "published_at": "2026-11-30T15:16:19+00:00",
-      "category": "ios",
+      "title": "Automation and more in GitHub Copilot for JetBrains",
+      "summary": "This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and chat sessions more reliable.",
+      "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+      "source": "GitHub Changelog",
+      "published_at": "2026-11-30T19:59:59+00:00",
+      "category": "agent_tools",
       "tags": [
-        "apple",
-        "devices"
+        "github",
+        "developer-tools"
       ],
       "article_type": "news"
     },
     {
-      "title": "Teardown: Audiovox MVX-450",
-      "summary": "This Audiovox MVX-450 from 1995 is a perfect example. While it admittedly doesn’t pack in a fraction of the capability present in a modern smartphone, and in truth is pretty simplistic even when compared to the “dumb phones” of the early 2000s, it’s a perfectly capable mobile telephone.",
-      "url": "https://hackaday.com/2026/11/30/teardown-audiovox-mvx-450",
-      "source": "Hackaday",
-      "published_at": "2026-11-30T15:00:41+00:00",
-      "category": "hardware",
-      "tags": [
-        "hardware",
-        "maker"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Best Cyber Monday deals: Google, Samsung, new Kindles, Echo, Anker, more",
-      "summary": "If you’re looking to upgrade your setup with a robotic cleaning system, Roborock should be your first choice – its models are easily some of the best out there and you can now score giant Black Friday deals at up to $1,610 off its ultra-intelligent 2026 releases.",
-      "url": "https://9to5google.com/2026/11/30/best-cyber-monday-deals-google-samsung-kindle-echo",
-      "source": "9to5Google",
-      "published_at": "2026-11-30T14:01:14+00:00",
-      "category": "android",
-      "tags": [
-        "android",
-        "google"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Fans of XCOM really need to check out Cyber Knights: Flashpoint, with a big update and discount",
-      "summary": "They've just released a stonking big update to the game bringing a whole new character class with the Drone Pilot. This means the game now has over 60 different class combinations to work through, to really be able to build up an interesting team.",
-      "url": "https://www.gamingonlinux.com/2026/11/fans-of-xcom-really-need-to-check-out-cyber-knights-flashpoint-with-a-big-update-and-discount",
-      "source": "GamingOnLinux",
-      "published_at": "2026-11-30T09:08:57+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
-      "summary": "Anthropic is delaying training for its next generation of AI models and moving more than 100 specialists into safety teams. CEO Dario Amodei is also proposing five principles for binding AI legislation, including mandatory waiting periods to slow self-improving AI.",
-      "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation",
-      "source": "The Decoder",
-      "published_at": "2026-11-30T14:55:18+00:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "The awesome looking vehicle combat game FUMES just added a big \"kinda\" Rally update",
-      "summary": "\"FUMES is a single-player and online co-op game inspired by the golden era of vehicular combat genre. Straight-forward, fast paced, intense gameplay. Get into the car, slap some weapons on and cruise twisted wastes.",
-      "url": "https://www.gamingonlinux.com/2026/11/the-awesome-looking-vehicle-combat-game-fumes-just-added-a-big-kinda-rally-update",
-      "source": "GamingOnLinux",
-      "published_at": "2026-11-30T08:57:51+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
-      "summary": "We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence.",
-      "url": "https://arxiv.org/abs/2611.35062",
+      "title": "Beyond Group Size: The Spectral Geometry of Plackett-Luce Supervision",
+      "summary": "LLM post-training increasingly uses ranked groups of candidate responses rather than isolated pairwise choices. But a complete ranking is not simply a collection of independent pairwise comparisons: under the Plackett-Luce model, candidates are selected sequentially, so a pair contributes information only while both members remain in the ranking.",
+      "url": "https://arxiv.org/abs/2611.38105",
       "source": "arXiv cs.AI",
-      "published_at": "2026-11-30T00:00:00-05:00",
+      "published_at": "2026-12-01T00:00:00-05:00",
       "category": "ai",
       "tags": [
         "ai",
@@ -226,25 +255,12 @@
       "article_type": "research"
     },
     {
-      "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
-      "summary": "CuDPlan was an early GPU planner for cost-optimal classical planning. It combined a compact postfix representation of grounded actions with batched state expansion on the graphics card and hash-based duplicate detection on the CPU.",
-      "url": "https://arxiv.org/abs/2611.35069",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-11-30T00:00:00-05:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "research"
-      ],
-      "article_type": "research"
-    },
-    {
-      "title": "iPod Nano Can Finally Run iOS",
-      "summary": "The project uses iOS with a modified kernel. Memory compression helps it run within the iPod nano's 64MB of RAM, while a graphics chip shared with the second-generation iPod touch allows hardware acceleration.",
-      "url": "https://www.macrumors.com/2026/11/29/ipod-nano-can-finally-run-ios",
+      "title": "macOS Golden Gate 27.3 Beta 3 Now Available for Developers",
+      "summary": "Apple today seeded the third beta of macOS Golden Gate 27.3, with the software coming two weeks after the second beta. Registered developers can download macOS Golden Gate 27.3 by opening up the System Settings app, clicking on General, selecting Software Update, and opting in to macOS Golden Gate betas.",
+      "url": "https://www.macrumors.com/2026/11/30/apple-releases-macos-27-3-beta-3",
       "source": "MacRumors",
-      "published_at": "2026-11-29T18:10:38+00:00",
-      "category": "ios",
+      "published_at": "2026-11-30T21:51:12+00:00",
+      "category": "macos",
       "tags": [
         "apple",
         "devices"
@@ -252,25 +268,37 @@
       "article_type": "news"
     },
     {
-      "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
-      "summary": "AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where external untrusted data can legitimately determine their next action.",
-      "url": "https://arxiv.org/abs/2611.35150",
+      "title": "StateForge: Synthesizing Verifiable Long-Horizon Data for Tool-Using Agents via State-Change Supervision",
+      "summary": "Synthesizing long-horizon training data for tool-using agents requires reachable goals and verifiable outcomes. Successful tool calls do not guarantee task completion, while reference-call matching can reject valid alternative executions.",
+      "url": "https://arxiv.org/abs/2611.38108",
       "source": "arXiv cs.AI",
-      "published_at": "2026-11-30T00:00:00-05:00",
+      "published_at": "2026-12-01T00:00:00-05:00",
       "category": "ai",
       "tags": [
         "ai",
-        "research",
-        "models"
+        "research"
       ],
       "article_type": "research"
     },
     {
-      "title": "FreeRDP 3.34 Adds Experimental AV2 & HEVC Codec Support",
-      "summary": "FreeRDP 3.34 is out today as a major update to this open-source Remote Desktop Protocol (RDP) implementation that works across platforms with both client and server functionality.",
-      "url": "https://www.phoronix.com/news/FreeRDP-3.34-Released",
+      "title": "Rethinking Decomposition: A Controlled Pilot Study of Agentic Text-to-SQL",
+      "summary": "Agentic Text-to-SQL systems often decompose complex questions into intermediate sub-questions before SQL generation. However, the independent contribution of decomposition remains unclear, as existing approaches typically combine it with other architectural components.",
+      "url": "https://arxiv.org/abs/2611.38183",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-01T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "Linux 7.5 To Introduce An In-Kernel QUIC Implementation",
+      "summary": "A very exciting feature addition to look forward to with the upcoming Linux 7.5 kernel cycle is the addition of a kernel implementation of QUIC as the modern transport layer network protocol designed for lower latency and greater performance over traditional TCP while also being encrypted by default.",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Networking-QUIC",
       "source": "Phoronix",
-      "published_at": "2026-11-30T07:57:46-05:00",
+      "published_at": "2026-12-01T09:16:40-05:00",
       "category": "linux",
       "tags": [
         "linux",
@@ -279,41 +307,41 @@
       "article_type": "news"
     },
     {
-      "title": "JetBrains IDEs now use GPU rendering by default on Wayland",
-      "summary": "JetBrains has enabled GPU-accelerated rendering by default for its IDEs, including IntelliJ IDEA and PyCharm, when running natively on Wayland. Version 2026.3 uses Vulkan to move more drawing work to your GPU, rather than your CPU, which has handled it by default since JetBrains’ first Wayland preview builds in 2024.",
-      "url": "https://www.omgubuntu.co.uk/2026/11/jetbrains-gpu-rendering-on-wayland",
-      "source": "OMG! Ubuntu",
-      "published_at": "2026-11-30T04:28:00+00:00",
-      "category": "linux",
-      "tags": [
-        "ubuntu",
-        "desktop"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "First Ubuntu 27.04 monthly snapshot released for testing",
-      "summary": "The first monthly development snapshot of Ubuntu 27.04 ‘Tenacious T-Rex‘ is now available for download, testing and prodding about in. There’ll be at least 4 more of these ‘throwaway artefacts’ until the stable version of Ubuntu 27.04 is released on 22 April 2027.",
-      "url": "https://www.omgubuntu.co.uk/2026/11/ubuntu-2704-monthly-snapshot-1-released",
-      "source": "OMG! Ubuntu",
-      "published_at": "2026-11-29T19:51:38+00:00",
-      "category": "linux",
-      "tags": [
-        "ubuntu",
-        "desktop"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Linux 7.4's I/O Performance Gains Shown On The System76 Thelio Prime",
-      "summary": "With the recently redesigned System76 Thelio Prime AMD-powered SFF PC, I ran some benchmarks exploring the performance of the upcoming Linux 7.4 kernel on this Linux desktop computer.",
-      "url": "https://www.phoronix.com/news/Linux-7.4-System76-Thelio-Prime",
+      "title": "Linux 5.10 LTS & 5.15 LTS Kernels Reach End Of Life",
+      "summary": "The Linux 5.10 kernel that was the Long Term Support (LTS) kernel version for 2020 and the Linux 5.15 kernel as the 2021 LTS versions are now both end-of-life.",
+      "url": "https://www.phoronix.com/news/Linux-5.10-5.15-LTS-EOL",
       "source": "Phoronix",
-      "published_at": "2026-11-29T11:30:00-05:00",
+      "published_at": "2026-12-01T06:30:36-05:00",
       "category": "linux",
       "tags": [
         "linux",
         "open-source"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "New AVX2 Optimizations For SHA-512 Heading To Linux 7.5",
+      "summary": "The libcrypto code within the kernel is set to see some more performance optimizations on Linux 7.5 for all the AMD and Intel CPUs out there supporting Advanced Vector Extensions 2 (AVX2) and focused on the SHA-512 hashing performance.",
+      "url": "https://www.phoronix.com/news/Linux-7.5-SHA-512-More-AVX2",
+      "source": "Phoronix",
+      "published_at": "2026-12-01T06:23:02-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Install Ubuntu on NVIDIA RTX Spark",
+      "summary": "Canonical has released an Ubuntu concept image for developers to run Linux on NVIDIA RTX Spark – NVIDIA’s new Superchip designed for laptops and compact desktops.",
+      "url": "https://ubuntu.com//blog/ubuntu-on-nvidia-rtx-spark",
+      "source": "Ubuntu Blog",
+      "published_at": "2026-12-01T09:59:16+00:00",
+      "category": "linux",
+      "tags": [
+        "ubuntu",
+        "linux"
       ],
       "article_type": "news"
     }
