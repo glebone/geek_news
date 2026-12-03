@@ -1,28 +1,55 @@
 {
   "schema_version": 2,
-  "date": "2026-12-02",
-  "generated_at": "2026-12-01T23:11:38Z",
-  "count": 25,
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T04:20:14Z",
+  "count": 29,
   "articles": [
     {
-      "title": "Build a .NET decision agent with Microsoft Agent Framework and Foundry",
-      "summary": "Build a .NET agent that uses Microsoft-Decision-1.1 to classify support tickets, return typed results, and run in Microsoft Foundry Hosted Agents without a conversational model.",
-      "url": "https://devblogs.microsoft.com/dotnet/build-a-decisionpowered-dotnet-agent-with-microsoft-agent-framework-and-microsoft-foundry",
-      "source": "dotnet Blog",
-      "published_at": "2026-12-01T18:00:00+00:00",
-      "category": "programming",
+      "title": "FreeBSD gets funding to work on secure boot, pkgbase and ports improvements, and more",
+      "summary": "FreeBSD will also work towards upstreaming its OpenJDK support and further improving its bhyve virtualisation tools. Another focus area will be pkgbase and ports, with the latter needing work to comply with modern expectations around security and compliance.",
+      "url": "https://www.osnews.com/story/146500/freebsd-gets-funding-to-work-on-secure-boot-pkgbase-and-ports-improvements-and-more",
+      "source": "OSNews",
+      "published_at": "2026-12-02T23:00:29+00:00",
+      "category": "open_source",
       "tags": [
-        "dotnet",
-        "programming"
+        "operating-systems",
+        "open-source",
+        "freebsd"
       ],
-      "article_type": "technical_article"
+      "article_type": "news"
     },
     {
-      "title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
-      "summary": "Until now, Mistral only offered embedding models through its API. The most recent was Codestral Embed for source code, released in May 2025. Clipstral is Mistral's first open embedding model and its first multimodal one.",
-      "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size",
+      "title": "Fortnite arrives on Linux in Beta but not for SteamOS yet",
+      "summary": "Steam Deck and Steam Machine do not currently support the Secure Boot features that Easy Anti-Cheat v2 relies on. Fortnite will support Steam’s devices if they support Secure Boot in their BIOS settings and sign SteamOS, or help deliver an alternate solution to Linux anticheat.",
+      "url": "https://www.gamingonlinux.com/2026/12/fortnite-arrives-on-linux-in-beta-but-not-for-steamos-yet",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-02T14:26:29+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Kotlin 2.5.0 Released",
+      "summary": "The Kotlin 2.5.0 release is out and Kotlin/Wasm is Stable! Here are the main highlights: For the complete list of changes, see What’s new in Kotlin 2.5.0 or the release notes on GitHub.",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/kotlin-2-5-0-released",
+      "source": "Kotlin Blog",
+      "published_at": "2026-12-02T12:15:24+00:00",
+      "category": "programming",
+      "tags": [
+        "kotlin",
+        "programming"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
+      "summary": "Google is launching two new real-time audio models, Gemini 4 Live and Gemini 4 Live Translate. The company says Gemini 4 Live starts responding in 0.39 seconds, more than three times faster than its predecessor, and can speak up unprompted when the camera view changes.",
+      "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate",
       "source": "The Decoder",
-      "published_at": "2026-12-01T21:12:55+00:00",
+      "published_at": "2026-12-02T19:43:05+00:00",
       "category": "ai",
       "tags": [
         "ai",
@@ -31,11 +58,11 @@
       "article_type": "news"
     },
     {
-      "title": "Claude Code v2.1.334",
-      "summary": "Added a search box to /model when the list has more than 25 models, matching names and model IDs; press ↓ for s and number keys ( #99239 ) ( #107237 ).",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+      "title": "Claude Code v2.1.335",
+      "summary": "Added Tab completion for /model , /effort , /mcp , /advisor , /tui and /color arguments; in these and the /plugin and /config menus, Enter runs what you typed unless you arrow to a row.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
       "source": "Claude Code",
-      "published_at": "2026-12-01T22:12:28+00:00",
+      "published_at": "2026-12-03T00:17:36+00:00",
       "category": "agent_tools",
       "tags": [
         "claude-code",
@@ -44,11 +71,11 @@
       "article_type": "release"
     },
     {
-      "title": "USB Data Blocker Adapter",
-      "summary": "In the past few years, I’ve found myself powering a lot from my PC’s USB ports and sometimes run into issues where I need power, but don’t want data.",
-      "url": "https://retrorgb.com/usb-data-blocker-adapter.html",
+      "title": "OSSC Composite & S-Video Native Support",
+      "summary": "Developer manfredi90 just released another alternate/2nd firmware for the original OSSC called “OSSC CVBS”, this time adding native support for composite and S-Video via the RCA and VGA inputs.",
+      "url": "https://retrorgb.com/ossc-composite-s-video-native-support.html",
       "source": "RetroRGB",
-      "published_at": "2026-11-30T23:03:16+00:00",
+      "published_at": "2026-12-02T17:15:10+00:00",
       "category": "retro_gaming",
       "tags": [
         "retro",
@@ -57,37 +84,11 @@
       "article_type": "news"
     },
     {
-      "title": "Pixel 11 Pro HiLight getting ‘Priority notifications’ with Android 17 QPR3",
-      "summary": "The habit I’ve adopted is using the AOD during work hours (at my desk with a phone stand) and placing my Pixel 11 Pro face down when winding down.",
-      "url": "https://9to5google.com/2026/12/01/pixel-11-hilight-priority-notifications",
-      "source": "9to5Google",
-      "published_at": "2026-12-01T22:30:28+00:00",
-      "category": "android",
-      "tags": [
-        "android",
-        "google"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Report: iPhone Duo outsold Samsung’s flagship foldables by 37% in its third week",
-      "summary": "While the iPhone Duo lagged behind two Samsung foldables during their respective first two weeks, it took the lead in weekly sales in its third week.",
-      "url": "https://9to5mac.com/2026/12/01/report-iphone-duo-outsold-samsungs-flagship-foldables-by-37-in-its-third-week",
-      "source": "9to5Mac",
-      "published_at": "2026-12-01T21:22:35+00:00",
-      "category": "hardware",
-      "tags": [
-        "apple",
-        "devices"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "A 3D Printed Microscope Stage For Accurate Motion",
-      "summary": "The precision build combines 3D-printed parts with off-the-shelf bearings to create a microscope stage capable of precise movement. The stage uses a NEMA 11 stepper motor, which drives an M3 lead screw through a set of 3D-printed gears.",
-      "url": "https://hackaday.com/2026/12/01/a-3d-printed-microscope-stage-for-accurate-motion",
+      "title": "MIDI Glove Makes Gestures Into Music",
+      "summary": "Musical instruments come in all shapes and sizes but [sneak-thief]’s Sneaky Gestures V2 has got to be one of the most unobtrusive, least imposing and– dare we say it?– sneakiest examples of an electronic instrument we’ve ever seen.",
+      "url": "https://hackaday.com/2026/12/02/midi-glove-makes-gestures-into-music",
       "source": "Hackaday",
-      "published_at": "2026-12-01T21:00:57+00:00",
+      "published_at": "2026-12-03T03:00:51+00:00",
       "category": "hardware",
       "tags": [
         "hardware",
@@ -96,102 +97,25 @@
       "article_type": "news"
     },
     {
-      "title": "Amazon pitches open-weight model Ergo against China's top AI, but restricts resellers above $20 million",
-      "summary": "Only then can it offer Ergo or modified versions as part of that service. Internal use and deployment in a company's own products or services outside of \"Model as a Service\" are unaffected.",
-      "url": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million",
-      "source": "The Decoder",
-      "published_at": "2026-12-01T20:34:41+00:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Here’s everything new in Android 17 QPR3 Beta 5 [Gallery]",
-      "summary": "Over the coming hours, we’ll dive into all of Android 17 QPR3 Beta 5’s new features and every single change. (The newest updates will be at the top of this list.",
-      "url": "https://9to5google.com/2026/12/01/android-17-qpr3-beta-5-everything-new",
-      "source": "9to5Google",
-      "published_at": "2026-12-01T22:19:56+00:00",
-      "category": "android",
-      "tags": [
-        "android",
-        "google"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Android 17 QPR3 Beta 5 rolling out for Pixel",
-      "summary": "Report issues via the Android Beta Feedback app on Pixel devices. Access it from the application drawer or Quick Settings to file bugs in Google’s issue tracker.",
-      "url": "https://9to5google.com/2026/12/01/android-17-qpr3-beta-5-pixel",
-      "source": "9to5Google",
-      "published_at": "2026-12-01T21:41:03+00:00",
-      "category": "android",
-      "tags": [
-        "android",
-        "google"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Third RCs for macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4 rolling out [U]",
-      "summary": "In addition to releasing the third developer betas across multiple OS 27.3 platforms, Apple is rolling out the third developer RCs for macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4.",
-      "url": "https://9to5mac.com/2026/12/01/third-rcs-for-macos-sequoia-15-8-4-and-macos-tahoe-26-7-4-rolling-out",
+      "title": "Proton Mail expands encrypted email content search to iOS",
+      "summary": "Users who rely on Proton’s email service to keep their communications private can now search the contents of their encrypted emails directly from the iOS app.",
+      "url": "https://9to5mac.com/2026/12/02/proton-mail-expands-encrypted-email-content-search-to-ios",
       "source": "9to5Mac",
-      "published_at": "2026-12-01T18:08:43+00:00",
-      "category": "macos",
+      "published_at": "2026-12-02T23:24:14+00:00",
+      "category": "ios",
       "tags": [
         "apple",
-        "devices"
+        "devices",
+        "proton"
       ],
       "article_type": "news"
     },
     {
-      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-      "summary": "Ergo is already geared for coding tasks, but as an open-weight model, it can be trained by enterprises for other long-horizon tasks of their choosing.",
-      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-01T17:45:00+00:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "macOS 27.3 public beta 3 now available, here’s what to expect",
-      "summary": "Following yesterday’s release of the developer beta, Apple is now rolling out the third public beta of macOS 27.3 ahead of this month’s release. Here’s what to expect.",
-      "url": "https://9to5mac.com/2026/12/01/macos-27-3-beta-3-public-beta-now-available-heres-what-to-expect",
-      "source": "9to5Mac",
-      "published_at": "2026-12-01T18:07:31+00:00",
-      "category": "macos",
-      "tags": [
-        "apple",
-        "devices"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Third iOS 27.3 and macOS Golden Gate 27.3 Public Betas Now Available",
-      "summary": "Apple today seeded the third betas of iOS 27.3, iPadOS 27.3, macOS Golden Gate 27.3, tvOS 27.3, and watchOS 27.3 to public beta testers. iOS 27.3 is a major update that adds a Vertical Tabs layout option and Adaptive Dark Mode for Safari.",
-      "url": "https://www.macrumors.com/2026/12/01/ios-27-3-public-beta-3",
-      "source": "MacRumors",
-      "published_at": "2026-12-01T18:06:22+00:00",
-      "category": "macos",
-      "tags": [
-        "apple",
-        "devices"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Check out the top Native Linux game releases for November 2026",
-      "summary": "Here's some of the highest-rated Native Linux games released on Steam during November 2026. Helping you to find something interesting to go and play if Native Linux gaming is your thing!",
-      "url": "https://www.gamingonlinux.com/2026/12/check-out-the-top-native-linux-game-releases-for-november-2026",
+      "title": "Mountains of Mad Deals Bundle brings Stygian: Reign of the Old Ones, Lovecraft's Untold Stories + more",
+      "summary": "Green Man Gaming have a fresh bundle up with Mountains of Mad Deals that brings some unspeakable horrors and nice savings for you. It also supports charity a bit too so that's nice to see.",
+      "url": "https://www.gamingonlinux.com/2026/12/mountains-of-mad-deals-bundle-brings-stygian-reign-of-the-old-ones-lovecrafts-untold-stories-more",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-01T09:00:27+00:00",
+      "published_at": "2026-12-02T13:04:43+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
@@ -200,11 +124,103 @@
       "article_type": "news"
     },
     {
-      "title": "Apple releases iOS 27.3 public beta 3, here’s what’s new",
-      "summary": "Apple has released iOS 27.3 public beta 3 for iPhone. The latest update includes more Siri AI changes and new privacy information for iPhone Duo face unlock.",
-      "url": "https://9to5mac.com/2026/12/01/apple-releases-ios-27-3-public-beta-3-heres-whats-new",
+      "title": "Value classes in Kotlin 2.5.0 and beyond",
+      "summary": "Kotlin 2.5.0 brings a long-awaited feature: full value classes! They are available in the Alpha stage, and in this blog post we’ll explain what full value classes are, how they compare to data classes, and how they connect to Project Valhalla on the JVM.",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/value-classes-in-kotlin-2-5-0-and-beyond",
+      "source": "Kotlin Blog",
+      "published_at": "2026-12-02T11:35:32+00:00",
+      "category": "programming",
+      "tags": [
+        "kotlin",
+        "programming"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Dead VFD replaced by LEDs in Vintage Tuner",
+      "summary": "Devices of this era naturally come with full schematics, so determining the VFD’s pin-out was relatively easy. Fortunately the VFD in this tuner wasn’t too complex, featuring just the frequency digits and indicators for e.g.",
+      "url": "https://hackaday.com/2026/12/02/dead-vfd-replaced-by-leds-in-vintage-tuner",
+      "source": "Hackaday",
+      "published_at": "2026-12-03T00:00:41+00:00",
+      "category": "retro_computing",
+      "tags": [
+        "hardware",
+        "maker"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "No new AirPods Pro this year, but this feature makes mine sound brand new",
+      "summary": "Apple hasn’t released new AirPods Pro this year, but one software feature has made my existing pair sound brand new. The difference came from adjusting the EQ to my liking.",
+      "url": "https://9to5mac.com/2026/12/02/no-new-airpods-pro-this-year-but-this-feature-makes-mine-sound-brand-new",
       "source": "9to5Mac",
-      "published_at": "2026-12-01T18:05:03+00:00",
+      "published_at": "2026-12-02T21:52:42+00:00",
+      "category": "hardware",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Android 17 December update rolling out with eight Pixel fixes",
+      "summary": "Google is rolling out the December 2026 security patch for Android 17 on the Pixel 10, Pixel 11 Pro, Pixel 11 Pro XL, and Pixel 11 Pro Fold.",
+      "url": "https://9to5google.com/2026/12/02/android-17-december-pixel-update",
+      "source": "9to5Google",
+      "published_at": "2026-12-02T19:23:22+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Uncovering hidden TCP throttling in the Linux kernel",
+      "summary": "The actual issue is a bit too technical for me to fully grasp, but it was reported upstream to the Linux kernel and it’s being worked on.",
+      "url": "https://www.osnews.com/story/146465/uncovering-hidden-tcp-throttling-in-the-linux-kernel",
+      "source": "OSNews",
+      "published_at": "2026-11-30T22:38:08+00:00",
+      "category": "open_source",
+      "tags": [
+        "operating-systems",
+        "open-source"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "After Steam Nest Fest cancellation, indie store itch.io is going to run their own",
+      "summary": "While Next Fest will return eventually, it's nice to see something is going to fill the gap. Could be a good time for the itch.io store to pull in more gamers, and they recently held their first Showcase Event too .",
+      "url": "https://www.gamingonlinux.com/2026/12/after-steam-nest-fest-cancellation-indie-store-itch-io-is-going-to-run-their-own",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-02T12:17:39+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games",
+        "steam"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "summary": "Anthropic may benefit from this partnership for another reason. Enterprises are increasingly adopting open-weight models for their needs, which they can run on their own hardware — no need to trust a proprietary AI lab.",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-02T14:00:00+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "iOS 27.2 adds new age verification feature using selfie",
+      "summary": "While iOS already offered other methods of age verification, such as using a credit card or scanning your ID, iOS 27.2 introduced a new option: taking a selfie.",
+      "url": "https://9to5mac.com/2026/12/02/ios-27-2-introduces-new-age-verification-feature-using-selfie",
+      "source": "9to5Mac",
+      "published_at": "2026-12-02T21:03:38+00:00",
       "category": "ios",
       "tags": [
         "apple",
@@ -213,25 +229,24 @@
       "article_type": "news"
     },
     {
-      "title": "Here's the Top 50 most played Steam Deck games for November 2026",
-      "summary": "Another month is down and we're approaching the holiday period - here's what's been most popular on the Steam Deck over November 2026. Read the full article on GamingOnLinux .",
-      "url": "https://www.gamingonlinux.com/2026/12/heres-the-top-50-most-played-steam-deck-games-for-november-2026",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-01T08:30:18+00:00",
-      "category": "linux",
+      "title": "Google Calculator 10.0 starts rolling out currency & unit conversions on Android",
+      "summary": "Calculator 10.0 is rolling out via the Google Play Store with a beta program now available. Unit conversions are appearing today following a server-side update.",
+      "url": "https://9to5google.com/2026/12/02/google-calculator-10-0-convert",
+      "source": "9to5Google",
+      "published_at": "2026-12-02T19:03:54+00:00",
+      "category": "android",
       "tags": [
-        "linux-gaming",
-        "games",
-        "steam"
+        "android",
+        "google"
       ],
       "article_type": "news"
     },
     {
-      "title": "Arc Raiders is getting a permanent PvE mode as a map condition",
-      "summary": "The players have spoken, they liked the PvE mode in Arc Raiders enough that it's coming back permanently - as a map condition. This won't satisfy everyone, since at its core the game is designed around the tense PvPvE encounters.",
-      "url": "https://www.gamingonlinux.com/2026/12/arc-raiders-is-getting-a-permanent-pve-mode-as-a-map-condition",
+      "title": "Heavy metal platformer Voivod: The Nuclear Warrior arrives January 26, 2027",
+      "summary": "Chaosmonger Studio, in collaboration with legendary Canadian metal band Voivod, has announced that Voivod: The Nuclear Warrior will launch on January 26, 2027. Read the full article on GamingOnLinux .",
+      "url": "https://www.gamingonlinux.com/2026/12/heavy-metal-platformer-voivod-the-nuclear-warrior-arrives-january-26-2027",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-01T08:18:03+00:00",
+      "published_at": "2026-12-02T11:26:26+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
@@ -240,25 +255,64 @@
       "article_type": "news"
     },
     {
-      "title": "Valve cancel the February 2027 Next Fest Steam event",
-      "summary": "Oh dear, Valve have gone and cancelled February 2027 Next Fest because they're getting too buried in releases and demos. Read the full article on GamingOnLinux .",
-      "url": "https://www.gamingonlinux.com/2026/12/valve-cancel-the-february-2027-next-fest-steam-event",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-01T08:03:54+00:00",
-      "category": "linux",
+      "title": "Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment",
+      "summary": "A South Korean Claude user threatened in a chat to bomb Anthropic's headquarters, triggering FBI involvement and a police response with a tactical unit. The threat turned out to be a bad joke typed into a chat.",
+      "url": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment",
+      "source": "The Decoder",
+      "published_at": "2026-12-02T12:42:42+00:00",
+      "category": "ai",
       "tags": [
-        "linux-gaming",
-        "games",
-        "steam"
+        "ai",
+        "models"
       ],
       "article_type": "news"
     },
     {
-      "title": "Selective Verification of Transferred Evidence-Interaction Explanations in Retrieval-Augmented Language Models",
-      "summary": "Passage-deletion effects and interactions in retrieval-augmented generation (RAG) can differ across language-model readers, making direct transfer of evidence-use explanations unreliable. We formulate transfer as selective verification of intervention-defined claims under a limited target-response budget.",
-      "url": "https://arxiv.org/abs/2611.38190",
+      "title": "Google announces Gemini 4 Live to power Gemini Live, Android XR, & more",
+      "summary": "Google is following last month’s Neon launch with Gemini 4 Live and Gemini 4 Live Translate to “deliver even faster and more natural real-time interactions.”",
+      "url": "https://9to5google.com/2026/12/02/gemini-4-live",
+      "source": "9to5Google",
+      "published_at": "2026-12-02T18:15:14+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "summary": "Anthropic says that Claude for Apple Watch is now available for all plans, including its free tier. In addition to voice commands, users can adjust a number of settings, including the speed and make of the model animating the chatbot, as well as its language and voice.",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-01T23:25:16+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "iOS 27 gives Apple Mail a convenient upgrade with this new setting",
+      "summary": "I haven’t been able to test the improved Smart Reply in Mail for long, but based on what I’ve experienced in iOS 27’s Messages app, it should prove far more useful than before.",
+      "url": "https://9to5mac.com/2026/12/02/ios-27-gives-apple-mail-a-convenient-upgrade-with-this-new-setting",
+      "source": "9to5Mac",
+      "published_at": "2026-12-02T19:19:03+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Awareness-Enabled Physics for Missing-Mechanism Discovery in Battery Ageing Dynamics",
+      "summary": "Accurate prediction of battery ageing is limited not only by parameter uncertainty, but also by physical mechanisms that are absent from the governing model and progressively emerge during long-term operation.",
+      "url": "https://arxiv.org/abs/2612.00004",
       "source": "arXiv cs.AI",
-      "published_at": "2026-12-01T00:00:00-05:00",
+      "published_at": "2026-12-02T00:00:00-05:00",
       "category": "ai",
       "tags": [
         "ai",
@@ -267,11 +321,24 @@
       "article_type": "research"
     },
     {
-      "title": "COSMIC Epoch 1.12 Released With Theme Bundles, Other Improvements",
-      "summary": "Following the recent release of Pop!_OS 26.04 LTS and a delay due to the US Thanksgiving holiday, COSMIC Epoch 1.12 is now available for this Rust-based desktop environment.",
-      "url": "https://www.phoronix.com/news/COSMIC-Epoch-1.12",
+      "title": "When Road IDs Do Not Transfer: Road-Set-Adaptive Trajectory Recovery Across Cities",
+      "summary": "Road-level trajectory recovery reconstructs traversed road segments from sparse GPS observations, supporting location-based Web services. Cross-city recovery remains challenging when the target road network has no reusable road IDs and its attributes and spatial layout differ from those of the source city.",
+      "url": "https://arxiv.org/abs/2612.00012",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-02T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "CachyOS vs. Pop!_OS vs. Ubuntu On The System76 Thelio Prime",
+      "summary": "From the new System76 Thelio Prime mini PC, Pop!_OS 24.04, Pop!_OS 26.04, CachyOS, Ubuntu 26.04 LTS, and Ubuntu 26.10 were tested in their out-of-the-box configurations for providing more perspective as to the performance of Pop!_OS 26.04.",
+      "url": "https://www.phoronix.com/review/pop-os-2604-cachyos",
       "source": "Phoronix",
-      "published_at": "2026-12-01T12:49:10-05:00",
+      "published_at": "2026-12-02T14:00:00-05:00",
       "category": "linux",
       "tags": [
         "linux",
@@ -280,50 +347,37 @@
       "article_type": "news"
     },
     {
-      "title": "Contingency Planning with Latent World Models under Irreversible Outcomes",
-      "summary": "Latent world models plan in a compact latent space by predicting the outcomes of actions. However, these planners typically judge a plan by one deterministic rollout and its latent distance to the goal.",
-      "url": "https://arxiv.org/abs/2611.38195",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-01T00:00:00-05:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "research"
-      ],
-      "article_type": "research"
-    },
-    {
-      "title": "Dell XPS 14 Performance With Omarchy vs. Ubuntu Linux",
-      "summary": "In addition to Dell offering Ubuntu 26.04 LTS on their new XPS 14 laptop powered by Intel Panther Lake , new this year is Dell beginning to support the Omarchy Linux distribution on their XPS hardware with usable \"day one\" support.",
-      "url": "https://www.phoronix.com/review/dell-xps-14-omarchy",
-      "source": "Phoronix",
-      "published_at": "2026-12-01T11:27:41-05:00",
-      "category": "linux",
-      "tags": [
-        "linux",
-        "open-source"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "What Is a Simulated Respondent Worth? Stretching Survey Budgets with Language Models",
-      "summary": "High-quality surveys are expensive, and language models are increasingly used as simulators to stretch fieldwork budgets. To determine where they save interviews, we measure any simulator in units of real respondents: a simulator is worth $r$ respondents if its predictions match the average accuracy of $r$ random people.",
-      "url": "https://arxiv.org/abs/2611.38214",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-01T00:00:00-05:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "research"
-      ],
-      "article_type": "research"
-    },
-    {
-      "title": "Miracle-wm 0.12 now supports Compiz-style wobbly windows",
-      "summary": "A wobbly windows plugin has arrived in the latest update to miracle-wm, the Wayland compositor built on Mir offering tiling window management. Miracle-wm creator, Canonical developer Matthew Kosarek, who works on the project in his free time, said Miracle-wm v0.12.0 supports the classic Compiz-style effect in the (entirely optional) wobbly-windows-plugin.",
-      "url": "https://www.omgubuntu.co.uk/2026/11/miracle-wm-adds-support-for-wobbly-windows",
+      "title": "Fortnite is finally playable on Linux (in beta)",
+      "summary": "On Ubuntu, Fortnite on Linux (beta) ought to work on Ubuntu 26.04 LTS and above, though playing it isn’t as simple as hitting a download button.",
+      "url": "https://www.omgubuntu.co.uk/2026/12/fortnite-for-linux-is-now-in-beta",
       "source": "OMG! Ubuntu",
-      "published_at": "2026-11-30T23:01:00+00:00",
+      "published_at": "2026-12-02T16:31:31+00:00",
+      "category": "linux",
+      "tags": [
+        "ubuntu",
+        "desktop"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Epic Games Brings Fortnite To Linux In Beta Form With EAC v2",
+      "summary": "Following the October announcement of Epic Games improving Easy Anti-Cheat 'EAC' on Linux with a new solution built around an anti-cheat systemd service and EBPF and UEFI Secure Boot, today Epic Games announced that their Fortnite game is in beta on Linux.",
+      "url": "https://www.phoronix.com/news/Epic-Fortnite-Linux-Beta",
+      "source": "Phoronix",
+      "published_at": "2026-12-02T10:22:20-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Linux App Release Roundup (November 2026)",
+      "summary": "December’s here, December’s here , and the first day of advent brings a recap of some smaller Linux app releases that were dished up during November 2026.",
+      "url": "https://www.omgubuntu.co.uk/2026/12/linux-app-release-roundup-november-2026",
+      "source": "OMG! Ubuntu",
+      "published_at": "2026-12-01T23:05:00+00:00",
       "category": "linux",
       "tags": [
         "ubuntu",
