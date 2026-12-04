@@ -1,0 +1,347 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T00:47:07Z",
+  "count": 26,
+  "articles": [
+    {
+      "title": "Broken Sword - The Smoking Mirror: Reforged set to arrive January 21, 2027",
+      "summary": "Broken Sword - The Smoking Mirror: Reforged now has a release date, with it set to arrive January 21st, 2027. Read the full article on GamingOnLinux .",
+      "url": "https://www.gamingonlinux.com/2026/12/broken-sword-the-smoking-mirror-reforged-set-to-arrive-january-21-2027",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-03T14:00:54+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Spring AI Agent for Java and Kotlin: The Next Step in the JetBrains–Spring Partnership",
+      "summary": "Today, the Spring team, in strategic collaboration with JetBrains, released Spring AI Agent, a new experimental project for building reliable AI agents inside Spring Boot applications.",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/spring-ai-agent-for-java-and-kotlin-the-next-step-in-the-jetbrains-spring-partnership",
+      "source": "Kotlin Blog",
+      "published_at": "2026-12-03T09:15:32+00:00",
+      "category": "programming",
+      "tags": [
+        "kotlin",
+        "programming"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "summary": "Mid-conversation system instructions are available in public preview across all Gemini 4 models in the Interactions API (through v1beta endpoint ), in the Gemini API .",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-03T18:00:00+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Claude Code v2.1.336",
+      "summary": "Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+      "source": "Claude Code",
+      "published_at": "2026-12-03T20:16:11+00:00",
+      "category": "agent_tools",
+      "tags": [
+        "claude-code",
+        "ai-coding"
+      ],
+      "article_type": "release"
+    },
+    {
+      "title": "FDSEmuSD – Famicom Disk System Emulator",
+      "summary": "Muramasa Entertainment just opened pre-orders on a new Famicom Disk System emulator: A device that still requires a FDS RAM Unit and only emulates the disk drive and disks.",
+      "url": "https://retrorgb.com/fdsemusd-famicom-disk-system-emulator.html",
+      "source": "RetroRGB",
+      "published_at": "2026-12-03T17:36:44+00:00",
+      "category": "retro_gaming",
+      "tags": [
+        "retro",
+        "gaming"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Vintage VFDs Meet Vintage ICs in Modern Clock Build",
+      "summary": "Clocks: The Ultimate Hack? That might be debatable, especially depending on who you ask. But when you add VFDs and vintage silicon to the mix?",
+      "url": "https://hackaday.com/2026/12/03/vintage-vfds-meet-vintage-ics-in-modern-clock-build",
+      "source": "Hackaday",
+      "published_at": "2026-12-04T00:00:36+00:00",
+      "category": "retro_computing",
+      "tags": [
+        "hardware",
+        "maker"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Apple Music Replay, iOS 27.3 beta 3, Ask9to5Mac",
+      "summary": "Benjamin and Chance talk about the latest incarnation of Apple Music Replay, the new Apple Podcasts Replay, and the launch of the not-really-red PRODUCT(RED) range.",
+      "url": "https://9to5mac.com/2026/12/03/happy-hour-619",
+      "source": "9to5Mac",
+      "published_at": "2026-12-03T21:57:00+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Tabletop Simulator 2.0 Beta overhauls everything, bringing support for Steam Deck / Steam Machine and Steam Frame",
+      "summary": "Tabletop Simulator 2.0 is now in Beta, with a huge list of changes and many parts of it modernised to bring support to more platforms too.",
+      "url": "https://www.gamingonlinux.com/2026/12/tabletop-simulator-2-0-beta-overhauls-everything-bringing-support-for-steam-deck-steam-machine-and-steam-frame",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-03T12:39:17+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games",
+        "steam"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Virtua Racing 32x Ported To Saturn",
+      "summary": "Developer Ardiloso has just released a port of the 32x’s Virtua Racing Deluxe to the Sega Saturn that runs at the same 30fps of the arcade original and fills the screen at 320×240 resolution.",
+      "url": "https://retrorgb.com/virtua-racing-32x-ported-to-saturn.html",
+      "source": "RetroRGB",
+      "published_at": "2026-12-03T17:10:07+00:00",
+      "category": "retro_gaming",
+      "tags": [
+        "retro",
+        "gaming"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Apple's iPhone Game of the Year Isn't Optimized for iPhone Duo",
+      "summary": "Ball x PIT after tapping the arrow to resize It's surprising that Apple chose an iPhone game not optimized for the Duo as its iPhone Game of the Year because the company has been promoting how many apps have been updated for the Duo.",
+      "url": "https://www.macrumors.com/2026/12/03/iphone-game-of-the-year-not-optimized",
+      "source": "MacRumors",
+      "published_at": "2026-12-03T23:38:05+00:00",
+      "category": "hardware",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Pixel Camera 11.3 rolling out to older phones with ‘Quick access’ slider redesign, Launch mode",
+      "summary": "After debuting on the Pixel 11 series in August, Pixel Camera 11.x is now coming to older Google phones with a handful of new features.",
+      "url": "https://9to5google.com/2026/12/03/pixel-camera-11-3",
+      "source": "9to5Google",
+      "published_at": "2026-12-03T17:25:02+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Trench Engr. is an RTS where you're an engineer digging the dirt in WWI",
+      "summary": "Extra points for the interesting and unique idea here - you're the one building the trenches in Trench Engr. Currently only available on itch.io , if you buy it there you'll also get a Steam key whenever it's approved by Valve.",
+      "url": "https://www.gamingonlinux.com/2026/12/trench-engr-is-an-rts-where-youre-an-engineer-digging-the-dirt-in-wwi",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-03T10:23:49+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Mistral AI applies language model architecture to vehicle crash physics",
+      "summary": "Mistral AI is bringing the architecture behind large language models to vehicle physics. Its new model, \"Crashtral,\" calculates front-impact deformations in seconds, aiming to complement traditional crash simulations.",
+      "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics",
+      "source": "The Decoder",
+      "published_at": "2026-12-03T14:00:08+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "A Robot Dog For The Rest Of Us",
+      "summary": "It’s certainly not the first attempt at a robot dog we’ve seen , though it is a competent one. What makes it a little different from the norm is that it comes with a full graphical simulation and remote control suite as a Windows app.",
+      "url": "https://hackaday.com/2026/12/03/a-robot-dog-for-the-rest-of-us",
+      "source": "Hackaday",
+      "published_at": "2026-12-03T21:07:18+00:00",
+      "category": "hardware",
+      "tags": [
+        "hardware",
+        "maker"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Neon Quarry is a 3D brick breaker incremental with Stanley Parable-style narration",
+      "summary": "Dave Jones, the voice of Halsin in Baldur's Gate 3, stars as The Foreman in Neon Quarry, the debut game from UK studio Incremental Foundry.",
+      "url": "https://www.gamingonlinux.com/2026/12/neon-quarry-is-a-3d-brick-breaker-incremental-with-stanley-parable-style-narration",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-03T09:57:57+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "summary": "From brainstorming holiday gifts and mapping out seasonal getaways to finding last-minute ingredient swaps, here’s what people are asking Gemini — plus prompts you can try right now.",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-03T14:00:00+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "iOS 27.2 adds Apple Photos invisible watermark feature, here’s how it works",
+      "summary": "iOS 27.2 introduced two main changes for Apple Photos , including a new feature that adds an invisible watermark when you use certain editing tools.",
+      "url": "https://9to5mac.com/2026/12/03/ios-27-2-adds-apple-photos-invisible-watermark-feature-heres-how-it-works",
+      "source": "9to5Mac",
+      "published_at": "2026-12-03T18:25:11+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Android 17 QPR2 is live in AOSP",
+      "summary": "Starting in Android 17 QPR2 , Android optimizes self-broadcasts —broadcasts (such as sendBroadcast() ) where every matching receiver runs in the same process that sent the broadcast—for all apps , regardless of targetSdkVersion .",
+      "url": "https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp",
+      "source": "Android Developers",
+      "published_at": "2026-12-03T00:00:00+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "developers"
+      ],
+      "article_type": "technical_article"
+    },
+    {
+      "title": "Vulkan: The Essential Standard for High-Performance Android Gaming",
+      "summary": "Vulkan gives you unmatched control over mobile hardware, but you don't need to be a graphics wizard to start using it. Depending on how your game is built, getting Vulkan up and running can range from a single click to a few custom tweaks.",
+      "url": "https://developer.android.com/blog/posts/vulkan-high-performance-android-gaming",
+      "source": "Android Developers",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "developers"
+      ],
+      "article_type": "technical_article"
+    },
+    {
+      "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
+      "summary": "A proof assistant can check a proof correctly while an interface displays the wrong result. We study how language models respond to such reports using 14 pairs of elementary Lean 4 statements and seven model deployments.",
+      "url": "https://arxiv.org/abs/2612.02471",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-03T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "A possible path towards intelligence",
+      "summary": "How neural architecture supports simultaneously coherent computation and associations between distant concepts remains an open question. We propose that one crucial ingredient of intelligence is a critical neural network, poised at a structural phase transition between an extremely recurrent (large-world) and a completely random (small world) architecture.",
+      "url": "https://arxiv.org/abs/2612.02533",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-03T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "Language models as blind estimators of real-world health data",
+      "summary": "Large language models (LLMs) are increasingly asked for quantitative health facts, but most benchmarks test recall of published numbers. We tested whether LLMs can estimate figures that real-world health data show but no one has published, and whether they know how uncertain they are.",
+      "url": "https://arxiv.org/abs/2612.02538",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-03T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "OpenZFS 2.4.5 Released With Support For Linux 7.3",
+      "summary": "OpenZFS 2.4.5 is out today to incorporate all of the fixes for OpenZFS 2.4 that have accumulated since the prior point release all the way back in August.",
+      "url": "https://www.phoronix.com/news/OpenZFS-2.4.5-Released",
+      "source": "Phoronix",
+      "published_at": "2026-12-03T17:04:03-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Snap store’s slop uploader returns under 8 new publisher names",
+      "summary": "Hundreds of apps flooded the Snap store last month, before being pulled. Now they’re creeping back under a bunch of generic-sounding publisher names. Over 100 new apps have re-appeared in recent days.",
+      "url": "https://www.omgubuntu.co.uk/2026/12/snap-slop-uploads-part-ii",
+      "source": "OMG! Ubuntu",
+      "published_at": "2026-12-03T17:45:52+00:00",
+      "category": "linux",
+      "tags": [
+        "ubuntu",
+        "desktop"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Snapdragon X2 Plus Powered HP OmniBook X Laptop 14-kr1xxx Sees Linux Patches",
+      "summary": "The latest Qualcomm Snapdragon X2 series laptop seeing Device Tree patches for enabling Linux support is the HP OmniBook X Laptop 14-kr1xxx that makes use of an X2 Plus SoC.",
+      "url": "https://www.phoronix.com/news/HP-OmniBook-Linux-14-kr1xxx",
+      "source": "Phoronix",
+      "published_at": "2026-12-03T06:30:31-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "When the clock is ticking: how vendor-backed OpenStack support put a cloud modernization effort back on track",
+      "summary": "In this case study, we look at how a tier-1 European enterprise and their systems integrator faced major roadblocks during a high-stakes cloud migration – and how Canonical Support intervened as an active engineering partner to put the project back on track.",
+      "url": "https://ubuntu.com//blog/openstack-support-cloud-modernization",
+      "source": "Ubuntu Blog",
+      "published_at": "2026-12-03T08:00:00+00:00",
+      "category": "linux",
+      "tags": [
+        "ubuntu",
+        "linux"
+      ],
+      "article_type": "news"
+    }
+  ]
+}
