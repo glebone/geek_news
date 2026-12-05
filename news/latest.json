@@ -1,29 +1,28 @@
 {
   "schema_version": 2,
   "date": "2026-12-05",
-  "generated_at": "2026-12-05T07:14:19Z",
+  "generated_at": "2026-12-05T13:45:57Z",
   "count": 23,
   "articles": [
     {
-      "title": "VKD3D-Proton version 3.2 out now, should enable more new games to \"just work\"",
-      "summary": "VKD3D-Proton, Proton's Direct3D 12 implementation for running Windows games on SteamOS / Linux, has a fancy new release available. With this release, some major back-end work happened so it might seem a bit small on the surface, but digging into the details it's clear this is an important release for Linux gaming.",
-      "url": "https://www.gamingonlinux.com/2026/12/vkd3d-proton-version-3-2-out-now-should-enable-more-new-games-to-just-work",
+      "title": "Heroic Games Launcher 3.0 Beta 2 is another feature-filled update",
+      "summary": "Ready for some more testing? The popular store and game manager Heroic Games Launcher 3.0 has Beta 2 now available. Read the full article on GamingOnLinux .",
+      "url": "https://www.gamingonlinux.com/2026/12/heroic-games-launcher-3-0-beta-2-is-another-feature-filled-update",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-04T15:26:45+00:00",
+      "published_at": "2026-12-05T09:56:44+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
-        "games",
-        "proton"
+        "games"
       ],
       "article_type": "news"
     },
     {
-      "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
-      "summary": "Alibaba's Qwen3.8-27B has drawn nearly 19,000 likes since its August release, and three of Hugging Face's five most-liked models now come from China, according to its fall State of Open Source report .",
-      "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model",
+      "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
+      "summary": "Chinese AI company MiniMax has released M4, a new model for text and images that matches Kimi K3.1 Pro on the Artificial Analysis Intelligence Index at less than half the cost per task.",
+      "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half",
       "source": "The Decoder",
-      "published_at": "2026-12-04T17:12:56+00:00",
+      "published_at": "2026-12-05T13:10:04+00:00",
       "category": "ai",
       "tags": [
         "ai",
@@ -58,15 +57,16 @@
       "article_type": "news"
     },
     {
-      "title": "Magnetic Core Memory as a USB Drive",
-      "summary": "Magnetic core memory is one of those fascinating technologies from electronic computing’s first couple of decades which has long ago been superseded by integrated circuits but which continues to exert a fascination.",
-      "url": "https://hackaday.com/2026/12/04/magnetic-core-memory-as-a-usb-drive",
+      "title": "FreeBSD Removes i386. Will Anyone Notice?",
+      "summary": "I already kicked FreeBSD out of my OS zoo when they announced that. For OpenBSD i386 is a second class citizen for already quite a while (only gets the most important bug fixes).",
+      "url": "https://hackaday.com/2026/12/05/freebsd-removes-i386-will-anyone-notice",
       "source": "Hackaday",
-      "published_at": "2026-12-05T06:00:04+00:00",
+      "published_at": "2026-12-05T12:00:17+00:00",
       "category": "hardware",
       "tags": [
         "hardware",
-        "maker"
+        "maker",
+        "freebsd"
       ],
       "article_type": "news"
     },
@@ -97,24 +97,25 @@
       "article_type": "news"
     },
     {
-      "title": "Here's what was announced during Devolver Direct 2026",
-      "summary": "Devolver Digital went all Charlie and the Chocolate Factory on us for their December 3rd, 2026 Devolver Direct. Five golden ticket winners get a tour of Volvy's Game Factory, and we get a look at six games Devolver are publishing.",
-      "url": "https://www.gamingonlinux.com/2026/12/heres-what-was-announced-during-devolver-direct-2026",
+      "title": "Epic Games Launcher Preview for Linux adds in GE-Proton 11-14",
+      "summary": "Until now since the initial preview release , Epic Games Launcher used GE-Proton 10-34 from March 2026, with GE-Proton 11-14 released only a few weeks ago.",
+      "url": "https://www.gamingonlinux.com/2026/12/epic-games-launcher-preview-for-linux-adds-in-ge-proton-11-14",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-04T10:44:37+00:00",
+      "published_at": "2026-12-05T09:13:10+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
-        "games"
+        "games",
+        "proton"
       ],
       "article_type": "news"
     },
     {
-      "title": "Expanding AI access for California’s public servants",
-      "summary": "California is where OpenAI was founded and where we’re headquartered today. We’re proud to support the public servants who serve our neighbors in city halls, county offices, and state agencies across California.",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "source": "OpenAI News",
-      "published_at": "2026-12-04T16:00:00+00:00",
+      "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
+      "summary": "Alibaba's Qwen3.8-27B has drawn nearly 19,000 likes since its August release, and three of Hugging Face's five most-liked models now come from China, according to its fall State of Open Source report .",
+      "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model",
+      "source": "The Decoder",
+      "published_at": "2026-12-04T17:12:56+00:00",
       "category": "ai",
       "tags": [
         "ai",
@@ -162,24 +163,25 @@
       "article_type": "news"
     },
     {
-      "title": "Bazzite Linux gets a quick 'Fortnite Update' release to support Easy Anti-Cheat V2",
-      "summary": "Bazzite Linux, the popular choice for many different PC gaming handhelds and media PCs has a new release out, improving the Fortnite Beta on Linux .",
-      "url": "https://www.gamingonlinux.com/2026/12/bazzite-linux-gets-a-quick-fortnite-update-release-to-support-easy-anti-cheat-v2",
+      "title": "Proton Experimental brings fixes for Gray Zone Warfare, Warcraft III: Reforged and more",
+      "summary": "We also just recently had Proton 11.0-3 , which Proton Experimental includes all changes from. And, additionally, DXVK 3.2 and VKD3D-Proton 3.2 were also put up to bring even more improvements to game performance.",
+      "url": "https://www.gamingonlinux.com/2026/12/proton-experimental-brings-fixes-for-gray-zone-warfare-warcraft-iii-reforged-and-more",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-04T10:28:35+00:00",
+      "published_at": "2026-12-05T08:55:47+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
-        "games"
+        "games",
+        "proton"
       ],
       "article_type": "news"
     },
     {
-      "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
-      "summary": "At $0.55 per task, it's roughly 6x cheaper than Qwen3.8-27B ($3.53). The weights are released under the Apache 2.0 license and run locally via Ollama , vLLM , and SGLang ; an API is available through Qwen Cloud .",
-      "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor",
-      "source": "The Decoder",
-      "published_at": "2026-12-04T10:17:36+00:00",
+      "title": "Expanding AI access for California’s public servants",
+      "summary": "California is where OpenAI was founded and where we’re headquartered today. We’re proud to support the public servants who serve our neighbors in city halls, county offices, and state agencies across California.",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": "OpenAI News",
+      "published_at": "2026-12-04T16:00:00+00:00",
       "category": "ai",
       "tags": [
         "ai",
@@ -201,24 +203,11 @@
       "article_type": "news"
     },
     {
-      "title": "This Week in Open Source for December 4, 2026",
-      "summary": "by Daryl Ducharme , Open Source Programs Office A look around the world of open source Faster code generation changes who gets to build—and who ends up holding the bag when things break.",
-      "url": "https://opensource.googleblog.com/2026/12/this-week-in-open-source-for-december-4.html",
-      "source": "Google Open Source",
-      "published_at": "2026-12-04T19:30:00+00:00",
-      "category": "open_source",
-      "tags": [
-        "google",
-        "open-source"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Dispatch is now confirmed to be getting a second season",
-      "summary": "AdHoc Studio have confirmed that Season 2 of Dispatch is coming, but it's in the early stages right now. So don't expect it any time soon.",
-      "url": "https://www.gamingonlinux.com/2026/12/dispatch-is-now-confirmed-to-be-getting-a-second-season",
+      "title": "We're on the road to Wine 12.0 with a first release candidate",
+      "summary": "The Wine feature freeze has arrived, as work towards Wine 12.0 ramps up with a first release candidate available for testing. Read the full article on GamingOnLinux .",
+      "url": "https://www.gamingonlinux.com/2026/12/were-on-the-road-to-wine-12-0-with-a-first-release-candidate",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-04T09:18:08+00:00",
+      "published_at": "2026-12-05T08:50:14+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
@@ -240,6 +229,19 @@
       "article_type": "news"
     },
     {
+      "title": "This Week in Open Source for December 4, 2026",
+      "summary": "by Daryl Ducharme , Open Source Programs Office A look around the world of open source Faster code generation changes who gets to build—and who ends up holding the bag when things break.",
+      "url": "https://opensource.googleblog.com/2026/12/this-week-in-open-source-for-december-4.html",
+      "source": "Google Open Source",
+      "published_at": "2026-12-04T19:30:00+00:00",
+      "category": "open_source",
+      "tags": [
+        "google",
+        "open-source"
+      ],
+      "article_type": "news"
+    },
+    {
       "title": "Jon Prosser Pushes for Year-Long Delay in iOS 26 Leaks Case",
       "summary": "Apple sued Prosser and Ramacciotti in July 2025 , accusing them of misappropriating trade secrets tied to then-unreleased iOS 26 software, including the Liquid Glass redesign, by accessing a development iPhone belonging to Apple engineer Ethan Lipnik.",
       "url": "https://www.macrumors.com/2026/12/04/jon-prosser-year-long-delay-ios-26-leaks-case",
@@ -249,6 +251,19 @@
       "tags": [
         "apple",
         "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "FEX 2612 Brings More JIT Improvements For Running x86_64 Games/Apps On ARM64 Linux",
+      "summary": "FEX 2612 released on Friday as the newest monthly feature release for this open-source emulator software used by the Steam Frame and elsewhere for running x86_64 games and applications in AArch64 (ARM64) Linux environments.",
+      "url": "https://www.phoronix.com/news/FEX-2612-Released",
+      "source": "Phoronix",
+      "published_at": "2026-12-05T06:09:11-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source"
       ],
       "article_type": "news"
     },
@@ -288,20 +303,6 @@
       "tags": [
         "ubuntu",
         "desktop"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "VKD3D-Proton 3.2 Released With DXIL-SPIRV Overhaul So More Of The New Games \"Just Work\"",
-      "summary": "VKD3D-Proton 3.2 is available today as the newest feature release to this Direct3D 12 implementation atop the Vulkan API that is used by Valve's Steam Play (Proton).",
-      "url": "https://www.phoronix.com/news/VKD3D-Proton-3.2",
-      "source": "Phoronix",
-      "published_at": "2026-12-04T10:18:07-05:00",
-      "category": "linux",
-      "tags": [
-        "linux",
-        "open-source",
-        "proton"
       ],
       "article_type": "news"
     }
